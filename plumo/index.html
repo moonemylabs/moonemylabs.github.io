@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Página de Plumo para moonemylabs.github.io/plumo/.
-  Generada por timebox/design/web/make_landing.py (editar ahí y volver a correr).
-  Concepto: la plantilla escrita a mano es la protagonista; la app mira hacia adelante
-  (siguiente evento, avisos, pendientes a mañana, alertas). Estilo pop pastel, sin mascota.
-  Día del lanzamiento: cambiar <span class="pill soon"> por <a class="pill" href="https://apps.apple.com/app/idXXXXXXXXXX">.
--->
+<!-- Página de Plumo. Generada por design/web/make_landing.py (editar ahí y volver a correr). -->
 <html lang="es" data-lang="es">
 <head>
 <meta charset="utf-8">
@@ -79,6 +73,10 @@
   .privacy-card h2{font-size:26px;margin:0}
   .privacy-card .ic{display:grid;place-items:center;width:72px;height:72px;border-radius:24px;background:var(--mint);font-size:34px;flex:none}
 
+  .shots{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+  .shots figure{margin:0;flex:none;width:min(300px,72vw);scroll-snap-align:start}
+  .shots img{width:100%;height:auto;border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .pill.get{background:#F6F1EA;color:#2E3A6B;border:0;font-weight:800;text-decoration:none}
   .heroband{background:#2E3A6B;color:#F6F1EA}
   .heroband .nav a.link,.heroband .brand{color:#F6F1EA}
   .heroband .langs{background:rgba(255,255,255,.12)}.heroband .langs button{color:#F6F1EA}
@@ -97,6 +95,7 @@
     <a class="brand" href="../"><span class="dot"></span>Moonemy Labs</a>
     <span class="spacer"></span>
     <a class="link" href="#funciones"><span lang="es">Funciones</span><span lang="en">Features</span></a>
+    <a class="link" href="#todo"><span lang="es">Todo en un lugar</span><span lang="en">Everything</span></a>
     <a class="link" href="#alertas"><span lang="es">Alertas</span><span lang="en">Alerts</span></a>
     <a class="link" href="#plus">Plus</a>
     <div class="langs" role="group" aria-label="Idioma / Language"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button></div>
@@ -105,10 +104,10 @@
   <section class="hero">
     <div>
       <img class="logo" src="logo.png" alt="Plumo">
-      <h1>Plumo<img src="plumo_feliz.png" alt=""></h1>
+      <h1>Plumo<img src="plumo_hola.png" alt=""></h1>
       <p class="lead" lang="es">Escribe tu día a mano, en tu plantilla. Plumo te recuerda lo que sigue, pasa lo pendiente a mañana y te avisa antes de que algo se complique.</p><p class="lead" lang="en">Write your day by hand, on your template. Plumo reminds you what's next, moves what's left to tomorrow and gives you a heads-up before things get messy.</p>
-      <span class="pill soon" aria-disabled="true"><span lang="es">Próximamente en la App Store</span><span lang="en">Coming soon to the App Store</span></span>
-      <p class="note" lang="es">Para iPad con Apple Pencil · Plus de pago único (US$3.99), sin suscripción · Español e inglés</p><p class="note" lang="en">For iPad with Apple Pencil · One-time Plus (US$3.99), no subscription · English and Spanish</p>
+      <a class="pill get" href="https://apps.apple.com/app/id6838525991"><span lang="es">Descárgala en la App Store</span><span lang="en">Download on the App Store</span></a>
+      <p class="note" lang="es">Para iPad con Apple Pencil, también en iPhone · Plus de pago único (US$3.99), sin suscripción · Español e inglés</p><p class="note" lang="en">For iPad with Apple Pencil, also on iPhone · One-time Plus (US$3.99), no subscription · English and Spanish</p>
     </div>
     <div class="ipad-stage" aria-hidden="true">
 
@@ -137,31 +136,32 @@
 </div></section>
 
 <section class="band alt" id="alertas"><div class="wrap">
-  <div class="mascot-row"><img src="plumo_guino.png" alt=""><div><h2 lang="es">Alertas antes de que el día se complique</h2><h2 lang="en">A heads-up before your day gets messy</h2>
+  <div class="mascot-row"><img src="plumo_celebra.png" alt=""><div><h2 lang="es">Alertas antes de que el día se complique</h2><h2 lang="en">A heads-up before your day gets messy</h2>
   <p class="sub" lang="es">Cortas, claras y sin regaños. Tú decides cuáles quieres.</p><p class="sub" lang="en">Short, clear and never preachy. You choose which ones you want.</p></div></div>
   <div class="alerts"><div class="alert a-butter"><span class="ai">⚠️</span><div><strong lang="es">Choque de horario</strong><strong lang="en">Time clash</strong><span lang="es">"Llamada equipo" (1:30) choca con "Comida 1-2".</span><span lang="en">"Team call" (1:30) clashes with "Lunch 1-2".</span></div></div><div class="alert a-peach"><span class="ai">⏳</span><div><strong lang="es">Día sobrecargado</strong><strong lang="en">Overloaded day</strong><span lang="es">Quedan 6 horas libres y planeaste 8.</span><span lang="en">6 free hours left, 8 planned.</span></div></div><div class="alert a-sky"><span class="ai">🎯</span><div><strong lang="es">Prioridad sin hora</strong><strong lang="en">Priority with no time</strong><span lang="es">"Caminar 20 min" aún no tiene bloque. ¿Le buscamos un hueco?</span><span lang="en">"Walk 20 min" has no block yet. Find a slot?</span></div></div><div class="alert a-lilac"><span class="ai">↪</span><div><strong lang="es">Se ha movido 3 veces</strong><strong lang="en">Moved 3 times</strong><span lang="es">"Cita dentista" pasa de día en día.</span><span lang="en">"Dentist appt" keeps moving day to day.</span></div></div></div>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <h2 lang="es">Más plantillas, la misma magia</h2><h2 lang="en">More templates, same magic</h2>
-  <p class="sub" lang="es">Empezamos con el Time Box. Después vienen otras plantillas que también se llenan a mano y te avisan.</p><p class="sub" lang="en">We start with the Time Box. More hand-filled templates with smart reminders are on the way.</p>
-  <div class="tpls"><div class="tpl a-sky"><strong lang="es">Semana a la vista</strong><strong lang="en">Week at a glance</strong><span lang="es">Avisos por día y resumen semanal</span><span lang="en">Daily reminders and a weekly summary</span></div><div class="tpl a-mint"><strong lang="es">Hábitos del mes</strong><strong lang="en">Monthly habits</strong><span lang="es">Marca con ✓ y mira tu mes, sin rachas</span><span lang="en">Tick with ✓ and see your month, no streaks</span></div><div class="tpl a-butter"><strong lang="es">Urgente / importante</strong><strong lang="en">Urgent / important</strong><span lang="es">Lo urgente pasa a tu Time Box de hoy</span><span lang="en">Urgent items go to today's Time Box</span></div><div class="tpl a-peach"><strong lang="es">Comidas de la semana</strong><strong lang="en">Weekly meals</strong><span lang="es">Lista de compras a partir de tu letra</span><span lang="en">A shopping list from your handwriting</span></div><div class="tpl a-lilac"><strong lang="es">Plan de estudio</strong><strong lang="en">Study plan</strong><span lang="es">Avisos antes de cada entrega</span><span lang="en">Reminders before each deadline</span></div><div class="tpl a-rose"><strong lang="es">Diario breve</strong><strong lang="en">Short journal</strong><span lang="es">Resumen del mes</span><span lang="en">A summary of your month</span></div></div>
-  <p class="note" lang="es">Próximamente. Las plantillas pueden cambiar.</p><p class="note" lang="en">Coming later. Templates may change.</p>
+<section class="band" id="todo"><div class="wrap">
+  <h2 lang="es">Más que un Time Box</h2><h2 lang="en">More than a Time Box</h2>
+  <p class="sub" lang="es">Tu semana, tu mes, tus hábitos, tu diario y tu vision board, todo escrito a mano y en un solo lugar.</p><p class="sub" lang="en">Your week, month, habits, journal and vision board, all written by hand in one place.</p>
+  <div class="tpls"><div class="tpl a-peach"><strong lang="es">Inicio</strong><strong lang="en">Home</strong><span lang="es">Hoy, tu semana, tu mes y tus páginas en un solo lugar</span><span lang="en">Today, your week, your month and your pages in one place</span></div><div class="tpl a-sky"><strong lang="es">Mi semana</strong><strong lang="en">My week</strong><span lang="es">Escribe a mano y cada tarea llega a su día, con aviso</span><span lang="en">Write by hand and each task reaches its day, with a reminder</span></div><div class="tpl a-mint"><strong lang="es">Mi mes y Hábitos</strong><strong lang="en">My month and Habits</strong><span lang="es">Marca con sello y mira tu mes, sin rachas</span><span lang="en">Stamp each day and see your month, no streaks</span></div><div class="tpl a-lilac"><strong lang="es">Diario y cuadernos</strong><strong lang="en">Journal and notebooks</strong><span lang="es">Portada, papel de color, puntos o líneas, y preguntas para empezar</span><span lang="en">Cover, paper color, dots or lines, and questions to get you started</span></div><div class="tpl a-butter"><strong lang="es">Vision board 2027</strong><strong lang="en">2027 vision board</strong><span lang="es">Fotos, palabras y hasta 6 metas; escribe sobre tus fotos</span><span lang="en">Photos, words and up to 6 goals; write on your photos</span></div><div class="tpl a-rose"><strong lang="es">Tu propio PDF</strong><strong lang="en">Your own PDF</strong><span lang="es">Trae tu planner en PDF, marca sus zonas y recibe avisos</span><span lang="en">Bring your PDF planner, mark its zones and get reminders</span></div></div>
+  <div class="shots"><figure><img lang="es" src="shot_es_1.jpg" alt="Escribe tu día a mano" loading="lazy"><img lang="en" src="shot_en_1.jpg" alt="Write your day by hand" loading="lazy"></figure><figure><img lang="es" src="shot_es_3.jpg" alt="Un diario con preguntas" loading="lazy"><img lang="en" src="shot_en_3.jpg" alt="A journal with prompts" loading="lazy"></figure><figure><img lang="es" src="shot_es_4.jpg" alt="Pega lo que quieras y escribe encima" loading="lazy"><img lang="en" src="shot_en_4.jpg" alt="Paste anything and write on top" loading="lazy"></figure><figure><img lang="es" src="shot_es_5.jpg" alt="Tus hábitos, con sello" loading="lazy"><img lang="en" src="shot_en_5.jpg" alt="Your habits, stamped" loading="lazy"></figure><figure><img lang="es" src="shot_es_7.jpg" alt="Todo en un lugar" loading="lazy"><img lang="en" src="shot_en_7.jpg" alt="Everything in one place" loading="lazy"></figure><figure><img lang="es" src="shot_es_8.jpg" alt="Tu vision board 2027" loading="lazy"><img lang="en" src="shot_en_8.jpg" alt="Your 2027 vision board" loading="lazy"></figure><figure><img lang="es" src="shot_es_10.jpg" alt="Tu diario también de noche" loading="lazy"><img lang="en" src="shot_en_10.jpg" alt="Your journal at night too" loading="lazy"></figure></div>
+  <p class="note" lang="es">Con modo oscuro, widgets, tu Calendario de Apple (solo lectura) y la app en español o inglés, como prefieras.</p><p class="note" lang="en">With dark mode, widgets, your Apple Calendar (view only) and the app in English or Spanish, your choice.</p>
 </div></section>
 
 <section class="band alt" id="plus"><div class="wrap">
-  <h2 lang="es">Gratis para cada día. Plus, una sola vez.</h2><h2 lang="en">Free for every day. Plus, just once.</h2>
+  <h2 lang="es">Gratis para empezar. Plus, una sola vez.</h2><h2 lang="en">Free to start. Plus, just once.</h2>
   <p class="sub" lang="es">Sin suscripción y sin cobros automáticos.</p><p class="sub" lang="en">No subscription and no automatic charges.</p>
   <div class="plans">
     <div class="plan">
-      <h3 lang="es">Gratis</h3><h3 lang="en">Free</h3><p class="price" lang="es">Para siempre</p><p class="price" lang="en">Forever</p>
-      <ul lang="es"><li>Días ilimitados con la plantilla time box</li><li>Lectura de tu letra y corrección</li><li>Aviso en cada bloque y "Siguiente" a la vista</li><li>Alertas del día</li><li>Pasar pendientes a mañana, eligiendo de una lista</li><li>Resumen del día</li></ul>
-      <ul lang="en"><li>Unlimited days with the time box template</li><li>Handwriting reading and corrections</li><li>Block reminders and "Next" always visible</li><li>Daily heads-ups</li><li>Carry what's left to tomorrow, picking from a list</li><li>Daily summary</li></ul>
+      <h3 lang="es">Gratis</h3><h3 lang="en">Free</h3><p class="price" lang="es">Sin pagar nada</p><p class="price" lang="en">No payment</p>
+      <ul lang="es"><li>Tu diario y tus cuadernos, sin límite</li><li>5 días de Time Box</li><li>Lectura de tu letra, avisos y alertas</li><li>Vision board y tu propio PDF</li><li>Resumen del día</li></ul>
+      <ul lang="en"><li>Your journal and notebooks, unlimited</li><li>5 days of Time Box</li><li>Handwriting reading, reminders and heads-ups</li><li>Vision board and your own PDF</li><li>Daily summary</li></ul>
     </div>
     <div class="plan plus">
       <h3>Plumo Plus</h3><p class="price" lang="es">US$3.99 · pago único</p><p class="price" lang="en">US$3.99 · one-time</p>
-      <ul lang="es"><li>Informe de la semana: en qué se fue tu tiempo, planeado frente a hecho y lo que se sigue moviendo</li><li>Pendientes que pasan solos a mañana</li><li>Buscar en días anteriores</li></ul>
-      <ul lang="en"><li>Weekly report: where your time went, planned vs. done and what keeps moving</li><li>Unfinished items carry over automatically</li><li>Search past days</li></ul>
+      <ul lang="es"><li>Time Box sin límite de días</li><li>Mi semana, Mi mes y Hábitos</li><li>Informe semanal: en qué se fue tu tiempo y lo que se sigue moviendo</li><li>Pendientes que pasan solos a mañana y búsqueda en días anteriores</li></ul>
+      <ul lang="en"><li>Time Box with no day limit</li><li>My week, My month and Habits</li><li>Weekly report: where your time went and what keeps moving</li><li>Unfinished items carry over automatically and search past days</li></ul>
     </div>
   </div>
   <p class="note" lang="es">El precio puede variar según el país; la App Store lo muestra en tu moneda.</p><p class="note" lang="en">Price may vary by country; the App Store shows it in your currency.</p>
