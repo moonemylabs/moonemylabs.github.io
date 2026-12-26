@@ -1,0 +1,6 @@
+/* Nunito alojada en el sitio (antes se cargaba desde internet). OFL 1.1, Copyright 2014 The Nunito Project Authors. */
+@font-face { font-family: "Nunito"; src: url("nunito-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("nunito-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("nunito-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("nunito-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("nunito-900.woff2") format("woff2"); font-weight: 900; font-display: swap; }

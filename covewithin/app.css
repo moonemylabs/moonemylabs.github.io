@@ -1,0 +1,30 @@
+/* CoveWithin: bosque en pixel art, verde musgo, crema y Nunito */
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-900.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+:root {
+  --bg: #F7F3EA; --surface: #FFFDF8; --ink: #2A2F27; --muted: #4F5548; --line: #E2DCCB;
+  --accent: #3F6B4E; --accent-ink: #FFFFFF; --mark: #F6D27A; --mark-ink: inherit;
+  --band-bg: #2F5240; --band-ink: #FFF8E8; --band-mark-ink: #2A2F27;
+  --priv-bg: #1E2B23; --priv-ink: #F7F3EA; --priv-muted: rgba(247,243,234,.84); --priv-card: rgba(255,255,255,.06); --priv-line: rgba(255,255,255,.14); --priv-check: #F6D27A;
+  --price-bg: #EAEFDD; --shot-bg: #E3E8D3; --eyebrow: #3F6B4E;
+  --head: "Nunito", ui-rounded, sans-serif; --body: "Nunito", ui-rounded, sans-serif;
+  --head-weight: 900; --head-track: -.02em; --head-line: 1.04;
+}
+.px, .px-deco, .px-row img, .priv-art.px { image-rendering: pixelated; image-rendering: crisp-edges; }
+.hero { background: linear-gradient(180deg, #F7F3EA 0%, #EEF0DF 100%); }
+.stack { position: relative; padding: 0 0 30px 70px; }
+.stack .big { width: 100%; border-radius: 24px; box-shadow: 0 26px 60px rgba(30,43,35,.25); }
+.stack .small { position: absolute; left: 0; bottom: 0; width: 36%; border-radius: 22px; box-shadow: 0 22px 44px rgba(30,43,35,.3); }
+.px-deco { position: absolute; width: 56px; }
+.px-deco.d1 { right: -14px; top: -28px; animation: bob 5s ease-in-out infinite; }
+.px-deco.d2 { left: 22px; top: 10px; animation: bob 6s ease-in-out infinite -2s; }
+@keyframes bob { 0%,100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+.row:nth-of-type(odd) .shot { background: #E3E8D3; }
+.row:nth-of-type(even) .shot { background: #F3E3D0; }
+.tile .watch { width: 180px; border-radius: 40px; border: 10px solid #1C1C1C; box-shadow: 0 16px 30px rgba(0,0,0,.2); }
+.px-row { display: flex; gap: 16px; }
+.px-row img { width: 56px; height: 56px; }
+.priv-art { width: 96px; }
+@media (max-width: 640px) { .stack { padding: 0 0 20px 34px; } .px-deco.d2 { display: none; } }

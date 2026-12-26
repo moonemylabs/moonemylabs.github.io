@@ -1,111 +1,231 @@
 <!doctype html>
-<html lang="es" data-lang="es">
+<html lang="es" data-lang="es"
+  data-title-es="CoveWithin · Rutinas sencillas, una cosa a la vez"
+  data-title-en="CoveWithin · Simple routines, one thing at a time">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CoveWithin</title>
-<meta name="description" content="CoveWithin: rutinas sencillas para mentes con TDAH. Un pequeño espacio para volver a ti.">
-<link rel="icon" href="../favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css">
-<script src="../lang.js"></script>
+<title>CoveWithin · Rutinas sencillas, una cosa a la vez</title>
+<meta name="description" content="CoveWithin: rutinas sencillas, una cosa a la vez y sin culpa, en pixel art. iPhone, iPad y Apple Watch. Pago único, sin cuenta. CoveWithin: simple routines, one thing at a time, no guilt, in pixel art. iPhone, iPad and Apple Watch. One-time purchase, no account.">
+<meta name="theme-color" content="#F4EEDD">
+<link rel="canonical" href="https://moonemylabs.github.io/covewithin/">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonemy Labs">
+<meta property="og:title" content="CoveWithin · Rutinas sencillas, una cosa a la vez">
+<meta property="og:description" content="CoveWithin: rutinas sencillas, una cosa a la vez y sin culpa, en pixel art. iPhone, iPad y Apple Watch. Pago único, sin cuenta.">
+<meta property="og:url" content="https://moonemylabs.github.io/covewithin/">
+<meta property="og:image" content="https://moonemylabs.github.io/covewithin/img/og-covewithin.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoveWithin: un bosque en pixel art y la lista de misiones del día.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CoveWithin · Rutinas sencillas, una cosa a la vez">
+<meta name="twitter:description" content="CoveWithin: rutinas sencillas, una cosa a la vez y sin culpa, en pixel art. iPhone, iPad y Apple Watch. Pago único, sin cuenta.">
+<meta name="twitter:image" content="https://moonemylabs.github.io/covewithin/img/og-covewithin.png">
+<link rel="preload" href="fonts/nunito-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/app-base.css">
+<link rel="stylesheet" href="app.css">
+<script src="../assets/idioma.js"></script>
 </head>
-<body>
-<div class="wrap">
-  <nav class="nav">
-    <a class="brand" href="../"><span class="dot"></span>Moonemy Labs</a>
-    <span class="spacer"></span>
-    <a class="link" href="#funciones"><span lang="es">Funciones</span><span lang="en">Features</span></a>
-    <a class="link" href="privacy.html"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a>
-    <a class="link" href="support.html"><span lang="es">Soporte</span><span lang="en">Support</span></a>
-    <div class="langs" role="group" aria-label="Idioma / Language"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button></div>
-  </nav>
+<body class="app-covewithin">
+<a class="skip" href="#funciones"><span lang="es">Ir al contenido</span><span lang="en">Skip to content</span></a>
 
-  <section class="hero">
-    <div>
-      <img class="logo" src="logo.png" alt="CoveWithin">
-      <h1>CoveWithin</h1>
-      <p class="lead" lang="es">Un pequeño espacio para volver a ti. Rutinas sencillas, una cosa a la vez, sin culpa.</p>
-      <p class="lead" lang="en">A little space to come back to yourself. Simple routines, one thing at a time, no guilt.</p>
-      <a class="pill" style="text-decoration:none" href="https://apps.apple.com/app/id6836586281"> <span lang="es">Descargar en la App Store</span><span lang="en">Download on the App Store</span></a>
-      <p class="note" lang="es">Gratis para iPhone · Plus de pago único, sin suscripción · Español e inglés</p>
-      <p class="note" lang="en">Free for iPhone · One-time Plus, no subscription · English and Spanish</p>
-    </div>
-    <div class="phones" aria-hidden="true">
-      <div class="glow"></div>
-      <div class="phone b"><img src="screen-dark.jpg" alt=""></div>
-      <div class="phone a"><img src="screen-light.jpg" alt=""></div>
-    </div>
-  </section>
+<div class="studio">
+  <div class="wrap studio-in">
+    <a class="home" href="../"><img src="../assets/img/moonemy-mark.svg" alt="" width="22" height="22"><span>Moonemy Labs</span></a>
+    <a class="more" href="../#apps"><span lang="es">Ver todas las apps</span><span lang="en">See all apps</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  </div>
 </div>
 
-<section class="band alt" id="funciones"><div class="wrap">
-  <h2 lang="es">Todo lo que tu día necesita, nada más</h2>
-  <h2 lang="en">Everything your day needs, nothing more</h2>
-  <p class="sub" lang="es">Pensada con mentes con TDAH en cuenta: menos decisiones, más claridad y celebraciones pequeñas.</p>
-  <p class="sub" lang="en">Designed with ADHD minds in mind: fewer decisions, more clarity and small celebrations.</p>
-  <div class="grid">
-    <div class="feat"><img class="e px" src="px-sun.png" alt="" width="56" height="56">
-      <h3 lang="es">Mañana tranquila</h3><h3 lang="en">Gentle morning</h3>
-      <p lang="es">Tus primeros pasos del día, a tu medida. Antes que todo, primero tú.</p>
-      <p lang="en">Your first steps of the day, your way. Before everything else, you.</p></div>
-    <div class="feat"><img class="e px" src="px-flag.png" alt="" width="56" height="56">
-      <h3 lang="es">Misiones con temporizador</h3><h3 lang="en">Quests with a timer</h3>
-      <p lang="es">Elige una. Dale play. El reloj se ve en la pantalla bloqueada y en la Isla Dinámica.</p>
-      <p lang="en">Pick one. Press play. The timer shows on your Lock Screen and Dynamic Island.</p></div>
-    <div class="feat"><img class="e px" src="px-done.png" alt="" width="56" height="56">
-      <h3 lang="es">Lo hecho, abajo</h3><h3 lang="en">Done drifts down</h3>
-      <p lang="es">Lo pendiente queda arriba. Lo que terminas baja con un ✓, para ver claro qué sigue.</p>
-      <p lang="en">What's left stays on top. What you finish moves down with a ✓, so the next step is clear.</p></div>
-    <div class="feat"><img class="e px" src="px-drop.png" alt="" width="56" height="56">
-      <h3 lang="es">Reto del agua</h3><h3 lang="en">Water quest</h3>
-      <p lang="es">Vaso a vaso, con recordatorios suaves que puedes ajustar o apagar.</p>
-      <p lang="en">Glass by glass, with gentle reminders you can adjust or turn off.</p></div>
-    <div class="feat"><img class="e px" src="px-mug.png" alt="" width="56" height="56">
-      <h3 lang="es">Rato para ti y movimiento</h3><h3 lang="en">Me time and movement</h3>
-      <p lang="es">Un rato para lo que te gusta y unos días de movimiento a la semana.</p>
-      <p lang="en">Time for what you enjoy, and a few days of movement each week.</p></div>
-    <div class="feat"><img class="e px" src="px-moon.png" alt="" width="56" height="56">
-      <h3 lang="es">Cierre del día</h3><h3 lang="en">Wind-down</h3>
-      <p lang="es">Un ritual corto para soltar el día, con modo oscuro que no encandila.</p>
-      <p lang="en">A short ritual to let the day go, with a dark mode that's easy on the eyes.</p></div>
+<header class="appnav">
+  <div class="wrap nav">
+    <a class="appname" href="./"><img src="img/icon-256.webp" alt="" width="40" height="40"><span>CoveWithin</span></a>
+    <nav class="links" aria-label="Secciones / Sections"><a href="#funciones"><span lang="es">Funciones</span><span lang="en">Features</span></a><a href="#privacidad"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a><a href="#precio"><span lang="es">Precio</span><span lang="en">Pricing</span></a><a href="#preguntas"><span lang="es">Preguntas</span><span lang="en">FAQ</span></a></nav>
+    <a class="mini" href="https://apps.apple.com/app/id6836586281" rel="noopener">App Store</a>
   </div>
-</div></section>
+</header>
 
-<section class="band"><div class="wrap">
-  <h2 lang="es">Hecha para que vuelvas, no para que te sientas mal</h2>
-  <h2 lang="en">Made to welcome you back, never to make you feel bad</h2>
-  <p class="sub" lang="es">Si te vas unos días, la app te recibe sin reproches.</p>
-  <p class="sub" lang="en">If you step away for a few days, the app welcomes you back without blame.</p>
-  <div class="trio">
-    <div><strong lang="es">Sin rachas rotas</strong><strong lang="en">No broken streaks</strong>
-      <span lang="es">Tus logros solo suman lo que sí pasó.</span><span lang="en">Your wins only count what did happen.</span></div>
-    <div><strong lang="es">A medias también cuenta</strong><strong lang="en">Halfway counts too</strong>
-      <span lang="es">Si paras una misión, queda como avance.</span><span lang="en">Stop a quest early and it still counts as progress.</span></div>
-    <div><strong lang="es">Tu semana, en calma</strong><strong lang="en">Your week, calmly</strong>
-      <span lang="es">Días que te presentaste y tiempo que te diste.</span><span lang="en">Days you showed up and time you gave yourself.</span></div>
-  </div>
-</div></section>
+<main>
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow"><span lang="es">iPhone, iPad y Apple Watch · Español e inglés</span><span lang="en">iPhone, iPad and Apple Watch · English and Spanish</span></p>
+        <h1 id="hero-t"><span lang="es">Un pequeño espacio <mark>para volver a ti</mark>.</span><span lang="en">A little space <mark>to come back to yourself</mark>.</span></h1>
+        <p class="lead" lang="es">Rutinas sencillas, una cosa a la vez y sin culpa. Lo pendiente arriba, lo hecho abajo y un temporizador para enfocarte solo en eso.</p>
+        <p class="lead" lang="en">Simple routines, one thing at a time, no guilt. What's left on top, what's done below, and a timer to focus on just that.</p>
+        <ul class="chips" role="list"><li lang="es">Pago único</li><li lang="es">Sin rachas rotas</li><li lang="es">Sin cuenta</li><li lang="es">Sin anuncios</li><li lang="en">One-time purchase</li><li lang="en">No broken streaks</li><li lang="en">No account</li><li lang="en">No ads</li></ul>
+        <div class="cta"><a class="btn primary" href="https://apps.apple.com/app/id6836586281" rel="noopener"><span lang="es">Descárgala en la App Store</span><span lang="en">Download on the App Store</span></a><a class="btn line" href="#funciones"><span lang="es">Ver cómo funciona</span><span lang="en">See how it works</span></a></div>
+        
+      </div>
+      <div class="hero-art"><div class="stack"><img lang="es" class="big" src="img/ipad-4-es.webp" alt="CoveWithin en iPad: el bosque de noche arriba del inicio." width="820" height="1093"><img lang="en" class="big" src="img/ipad-4-en.webp" alt="CoveWithin on iPad: the forest at night at the top of Home." width="820" height="1093"><img lang="es" class="small" src="img/iphone-2-es.webp" alt="Temporizador de una misión en iPhone." width="600" height="1304"><img lang="en" class="small" src="img/iphone-2-en.webp" alt="A quest timer on iPhone." width="600" height="1304"><img class="px-deco d1" src="px-moon.png" alt="" width="56" height="56"><img class="px-deco d2" src="px-sun.png" alt="" width="56" height="56"></div></div>
+    </div>
+  </section>
 
-<section class="band alt"><div class="wrap">
-  <div class="privacy-card">
-    <img class="e px" src="px-lock.png" alt="" width="72" height="72">
+  <section class="band" aria-label="CoveWithin">
+    <div class="wrap" data-reveal><p lang="es">Hecha para que vuelvas, no para que te sientas mal. Si te vas unos días, <mark>la app te recibe sin reproches</mark>.</p><p lang="en">Made to welcome you back, never to make you feel bad. If you step away for a few days, <mark>the app welcomes you back without blame</mark>.</p></div>
+  </section>
+
+  <section class="features" id="funciones" aria-labelledby="f-t">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow"><span lang="es">Qué hace</span><span lang="en">What it does</span></p>
+        <h2 id="f-t"><span lang="es">Todo lo que tu día necesita, <mark>nada más</mark></span><span lang="en">Everything your day needs, <mark>nothing more</mark></span></h2>
+      </div>
+      <article class="row " data-reveal>
+        <figure class="shot "><img lang="es" src="img/iphone-2-es.webp" alt="Temporizador de la misión Baño limpio." width="600" height="1304" loading="lazy" decoding="async"><img lang="en" src="img/iphone-2-en.webp" alt="Timer for the Clean bathroom quest." width="600" height="1304" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">01</p>
+          <h3><span lang="es">Elige una misión y dale play</span><span lang="en">Pick a quest and press play</span></h3>
+          <p lang="es">Una cosa a la vez. El temporizador sigue en tu pantalla bloqueada y en la Isla Dinámica, con pausa y seguir desde ahí. Te avisa con una vibración suave a la mitad y 2 minutos antes del final.</p><p lang="en">One thing at a time. The timer stays on your Lock Screen and in the Dynamic Island, with pause and resume right there. A gentle vibration at the halfway point and 2 minutes before the end.</p>
+        </div>
+      </article>
+      <article class="row flip " data-reveal>
+        <figure class="shot "><img lang="es" src="img/iphone-6-es.webp" alt="Vaciar la cabeza: cuatro pendientes ordenados en misiones." width="600" height="1304" loading="lazy" decoding="async"><img lang="en" src="img/iphone-6-en.webp" alt="Brain dump: four to-dos sorted into quests." width="600" height="1304" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">02</p>
+          <h3><span lang="es">Vacía tu cabeza</span><span lang="en">Brain dump</span></h3>
+          <p lang="es">Toca el micrófono y di todo lo que tienes pendiente. CoveWithin lo ordena en misiones de hoy, cada una con su icono y un tiempo realista. Revisas, quitas lo que no quieras y listo.</p><p lang="en">Tap the microphone and say everything on your mind. CoveWithin sorts it into today's quests, each with its icon and a realistic time. Review, remove what you don't want, done.</p><p class="fine" lang="es">Con Plus.</p><p class="fine" lang="en">With Plus.</p>
+        </div>
+      </article>
+      <article class="row " data-reveal>
+        <figure class="shot "><img lang="es" src="img/iphone-3-es.webp" alt="Reto del agua, rato para ti y cierre del día." width="600" height="1304" loading="lazy" decoding="async"><img lang="en" src="img/iphone-3-en.webp" alt="Water quest, me time and wind-down." width="600" height="1304" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">03</p>
+          <h3><span lang="es">Agua, movimiento y un rato para ti</span><span lang="en">Water, movement and me time</span></h3>
+          <p lang="es">Reto del agua vaso a vaso, con recordatorios que puedes ajustar o apagar. Un rato para lo que te gusta y días de movimiento en la semana.</p><p lang="en">Water quest glass by glass, with reminders you can adjust or turn off. Time for what you enjoy, and movement days in your week.</p>
+        </div>
+      </article>
+      <article class="row flip " data-reveal>
+        <figure class="shot "><img lang="es" src="img/iphone-7-es.webp" alt="Cierre del día con sus pasos." width="600" height="1304" loading="lazy" decoding="async"><img lang="en" src="img/iphone-7-en.webp" alt="Wind-down with its steps." width="600" height="1304" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">04</p>
+          <h3><span lang="es">Rituales para empezar y cerrar el día</span><span lang="en">Rituals to start and end the day</span></h3>
+          <p lang="es">Mañana tranquila: tus primeros pasos del día, a tu medida. Cierre del día: un ritual corto para soltar el día y descansar. Con tus propios pasos.</p><p lang="en">Gentle morning: your first steps of the day, your way. Wind-down: a short ritual to let the day go and rest. With your own steps.</p>
+        </div>
+      </article>
+      <article class="row " data-reveal>
+        <figure class="shot "><img lang="es" src="img/iphone-8-es.webp" alt="Tus logros de la semana, tu equilibrio y tu carta." width="600" height="1304" loading="lazy" decoding="async"><img lang="en" src="img/iphone-8-en.webp" alt="Your wins for the week, your balance and your letter." width="600" height="1304" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">05</p>
+          <h3><span lang="es">Sin rachas rotas</span><span lang="en">No broken streaks</span></h3>
+          <p lang="es">Solo cuenta lo que sí pasó. Si paras una misión a la mitad, queda como avance. Tu equilibrio muestra cómo se reparte tu semana, sin números ni partes en rojo, y cada semana recibes una carta corta que reconoce lo que sí hiciste.</p><p lang="en">Only what happened counts. Stop a quest halfway and it counts as progress. Your balance shows how your week is shared, with no numbers and nothing in the red, and each week a short letter notices what you did.</p><p class="fine" lang="es">Tu equilibrio y tu carta de la semana vienen con Plus.</p><p class="fine" lang="en">Your balance and weekly letter come with Plus.</p>
+        </div>
+      </article>
+      <article class="row flip " data-reveal>
+        <figure class="shot "><img lang="es" src="img/iphone-4-es.webp" alt="El bosque de noche arriba del inicio." width="600" height="1304" loading="lazy" decoding="async"><img lang="en" src="img/iphone-4-en.webp" alt="The forest at night at the top of Home." width="600" height="1304" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">06</p>
+          <h3><span lang="es">Tu rincón cambia con el día</span><span lang="en">Your corner follows the day</span></h3>
+          <p lang="es">Un bosque en pixel art arriba del inicio sigue la salida y la puesta del sol de tu zona horaria. Se calcula en tu iPhone, sin pedir tu ubicación y sin internet.</p><p lang="en">A pixel-art forest at the top of Home follows the sunrise and sunset for your time zone. It's worked out on your iPhone, without asking for your location and without internet.</p><p class="fine" lang="es">Con "Reducir movimiento" activado, el bosque se queda quieto.</p><p class="fine" lang="en">With Reduce Motion on, the forest stays still.</p>
+        </div>
+      </article>
+      <div class="tiles">
+        <article class="tile" data-reveal><img lang="es" class="watch" src="img/watch-1-es.webp" alt="Apple Watch con los pasos de Mañana tranquila." width="300" height="358" loading="lazy" decoding="async"><img lang="en" class="watch" src="img/watch-1-en.webp" alt="Apple Watch with the Gentle morning steps." width="300" height="358" loading="lazy" decoding="async">
+          <h3><span lang="es">En tu muñeca</span><span lang="en">On your wrist</span></h3>
+          <p lang="es">Apple Watch: tus misiones de hoy, un temporizador que vibra al final y marcar como hecho con un gesto.</p><p lang="en">Apple Watch: today's quests, a timer that taps you at the end, and mark as done with a swipe.</p>
+        </article>
+        <article class="tile" data-reveal><div class="px-row" aria-hidden="true"><img src="px-flag.png" alt="" width="56" height="56"><img src="px-drop.png" alt="" width="56" height="56"><img src="px-mug.png" alt="" width="56" height="56"><img src="px-done.png" alt="" width="56" height="56"></div>
+          <h3><span lang="es">A tu medida</span><span lang="en">Your way</span></h3>
+          <p lang="es">Cambia los pasos, las misiones, los nombres y el orden de las secciones. Más de 60 iconos en pixel art, widget "Tu día" y modo claro y oscuro. En iPad, sincronizada con tu iPhone por tu iCloud.</p><p lang="en">Change steps, quests, names and the order of sections. More than 60 pixel-art icons, a "Your day" widget and light and dark mode. On iPad, synced with your iPhone through your iCloud.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="priv" id="privacidad" aria-labelledby="p-t">
+    <div class="wrap priv-in">
+      <div data-reveal>
+        <p class="eyebrow"><span lang="es">Privacidad</span><span lang="en">Privacy</span></p>
+        <h2 id="p-t"><span lang="es">Privada <mark>de verdad</mark></span><span lang="en">Truly <mark>private</mark></span></h2>
+        <p class="sub" lang="es">Sin cuenta, sin rastreo y sin publicidad. Tus datos solo viajan a tu propia iCloud para verse en tu iPad; Moonemy Labs no puede verlos.</p>
+        <p class="sub" lang="en">No account, no tracking, no ads. Your data only travels to your own iCloud so you can see it on your iPad; Moonemy Labs cannot see it.</p>
+        <p class="sub"><a href="privacy.html"><span lang="es">Lee la política de privacidad</span><span lang="en">Read the privacy policy</span></a></p>
+        <img class="priv-art px" src="px-lock.png" alt="" width="96" height="96" loading="lazy">
+      </div>
+      <ul class="checks" role="list">
+        <li data-reveal><h3><span lang="es">Sin cuenta</span><span lang="en">No account</span></h3><p lang="es">Sin inicio de sesión. Abres la app y empiezas.</p><p lang="en">No sign-in. Open the app and start.</p></li>
+        <li data-reveal><h3><span lang="es">Tu voz, en tu iPhone</span><span lang="en">Your voice, on your iPhone</span></h3><p lang="es">Lo que dictas se reconoce dentro de tu iPhone. El micrófono es opcional.</p><p lang="en">What you dictate is recognized on your iPhone. The microphone is optional.</p></li>
+        <li data-reveal><h3><span lang="es">Con o sin Apple Intelligence</span><span lang="en">With or without Apple Intelligence</span></h3><p lang="es">En iPhone compatibles con Apple Intelligence, la carta y el orden de las misiones se escriben dentro del teléfono, sin internet. En los demás funcionan igual, con textos más sencillos.</p><p lang="en">On iPhones that support Apple Intelligence, the letter and the quest sorting are written on the phone, offline. On others they work too, with simpler texts.</p></li>
+        <li data-reveal><h3><span lang="es">Sin rastreo ni anuncios</span><span lang="en">No tracking, no ads</span></h3><p lang="es">No hay publicidad ni herramientas de seguimiento.</p><p lang="en">No ads and no tracking tools.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="price" id="precio" aria-labelledby="pr-t">
+    <div class="wrap">
+      <div class="sec-head center" data-reveal>
+        <p class="eyebrow"><span lang="es">Precio</span><span lang="en">Pricing</span></p>
+        <h2 id="pr-t"><span lang="es">Gratis para empezar. <mark>Plus, una sola vez.</mark></span><span lang="en">Free to start. <mark>Plus, just once.</mark></span></h2>
+      </div>
+      <div class="plans">
+        <article class="plan" data-reveal>
+          <h3><span lang="es">Gratis</span><span lang="en">Free</span></h3>
+          <ul role="list" lang="es"><li>Hasta 3 misiones con temporizador</li><li>Hasta 3 actividades</li><li>Hasta 4 pasos por ritual</li><li>Sin rachas rotas, sin anuncios</li></ul><ul role="list" lang="en"><li>Up to 3 quests with a timer</li><li>Up to 3 activities</li><li>Up to 4 steps per ritual</li><li>No broken streaks, no ads</li></ul>
+        </article>
+        <article class="plan plus" data-reveal><p class="badge"><span lang="es">Pago único</span><span lang="en">One-time purchase</span></p>
+          <h3><span lang="es">CoveWithin Plus</span><span lang="en">CoveWithin Plus</span></h3>
+          <ul role="list" lang="es"><li>Misiones, actividades y pasos sin límite</li><li>Renombra y ordena tus secciones</li><li>Vaciar la cabeza</li><li>Tu equilibrio y tu carta de la semana</li><li>Con Compartir en familia</li></ul><ul role="list" lang="en"><li>Unlimited quests, activities and steps</li><li>Rename and reorder your sections</li><li>Brain dump</li><li>Your balance and your weekly letter</li><li>With Family Sharing</li></ul>
+        </article>
+      </div>
+      <p class="price-note" lang="es">Sin suscripción y sin cobros automáticos. La App Store muestra el precio en tu moneda.</p><p class="price-note" lang="en">No subscription and no automatic charges. The App Store shows the price in your currency.</p>
+    </div>
+  </section>
+
+  <section class="faq" id="preguntas" aria-labelledby="q-t">
+    <div class="wrap faq-in">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow"><span lang="es">Preguntas</span><span lang="en">FAQ</span></p>
+        <h2 id="q-t"><span lang="es">Lo que más nos preguntan</span><span lang="en">Common questions</span></h2>
+        <p class="sub" lang="es">¿Otra duda? Escríbenos a <a href="mailto:moonemylabs@icloud.com?subject=CoveWithin">moonemylabs@icloud.com</a>.</p>
+        <p class="sub" lang="en">Another question? Write to <a href="mailto:moonemylabs@icloud.com?subject=CoveWithin">moonemylabs@icloud.com</a>.</p>
+      </div>
+      <div class="qa">
+        <details><summary><span lang="es">¿Plus es una suscripción?</span><span lang="en">Is Plus a subscription?</span></summary><p lang="es">No. Plus es un pago único. La app es gratis con hasta 3 misiones, 3 actividades y 4 pasos por ritual, y nunca se cobra nada automáticamente.</p><p lang="en">No. Plus is a one-time purchase. The app is free with up to 3 quests, 3 activities and 4 steps per ritual, and you're never charged automatically.</p></details>
+        <details><summary><span lang="es">¿En qué dispositivos funciona?</span><span lang="en">Which devices does it run on?</span></summary><p lang="es">En iPhone, en iPad (sincronizado con tu iPhone por tu iCloud) y en Apple Watch.</p><p lang="en">On iPhone, on iPad (synced with your iPhone through your iCloud) and on Apple Watch.</p></details>
+        <details><summary><span lang="es">¿Necesito internet?</span><span lang="en">Do I need internet?</span></summary><p lang="es">No. CoveWithin funciona sin internet.</p><p lang="en">No. CoveWithin works offline.</p></details>
+        <details><summary><span lang="es">¿Qué pasa si dejo la app unos días?</span><span lang="en">What if I step away for a few days?</span></summary><p lang="es">Nada malo. No hay rachas que se rompen: solo cuenta lo que sí hiciste y la app te recibe sin reproches.</p><p lang="en">Nothing bad. There are no streaks to break: only what you did counts, and the app welcomes you back without blame.</p></details>
+        <details><summary><span lang="es">¿CoveWithin es un tratamiento?</span><span lang="en">Is CoveWithin a treatment?</span></summary><p lang="es">No. CoveWithin es una herramienta de rutinas y autocuidado. No es un dispositivo médico y no diagnostica ni trata ninguna condición.</p><p lang="en">No. CoveWithin is a routine and self-care tool. It is not a medical device and does not diagnose or treat any condition.</p></details>
+        <details><summary><span lang="es">¿Cómo restauro mi compra?</span><span lang="en">How do I restore my purchase?</span></summary><p lang="es">Abre CoveWithin → Ajustes → tarjeta de Plus → «Restaurar compras». Más ayuda en <a href="support.html">Soporte</a>.</p><p lang="en">Open CoveWithin → Settings → Plus card → “Restore purchases”. More help on the <a href="support.html">Support</a> page.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="../assets/img/moonemy-mark.svg" alt="" width="44" height="44">
+      <div>
+        <p class="name"><a href="../">Moonemy Labs</a></p>
+        <p lang="es">CoveWithin es una app de Moonemy Labs, un estudio independiente.</p>
+        <p lang="en">CoveWithin is an app by Moonemy Labs, an independent studio.</p>
+      </div>
+    </div>
+    <nav aria-label="CoveWithin">
+      <p class="fh">CoveWithin</p>
+      <ul role="list" class="legal-links"><li><a href="privacy.html"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a></li><li><a href="support.html"><span lang="es">Soporte</span><span lang="en">Support</span></a></li></ul>
+    </nav>
+    <nav aria-label="Apps">
+      <p class="fh"><span lang="es">Más apps</span><span lang="en">More apps</span></p>
+      <ul role="list"><li><a href="../plumo/">Plumo</a></li><li><a href="../covewithin/" aria-current="page">CoveWithin</a></li><li><a href="../focusuniverse/">Focus Universe</a></li><li><a href="../brainvillage/">Brain Village</a></li><li><a href="../paperduck/">Paperduck</a></li></ul>
+    </nav>
     <div>
-      <h2 style="font-size:26px;margin:0" lang="es">Todo se queda en tu iPhone</h2>
-      <h2 style="font-size:26px;margin:0" lang="en">Everything stays on your iPhone</h2>
-      <p lang="es">Sin cuenta, sin rastreo y sin publicidad. <a href="privacy.html">Lee la política de privacidad</a>.</p>
-      <p lang="en">No account, no tracking, no ads. <a href="privacy.html">Read the privacy policy</a>.</p>
+      <p class="fh"><span lang="es">Contacto</span><span lang="en">Contact</span></p>
+      <p><a href="mailto:moonemylabs@icloud.com?subject=CoveWithin">moonemylabs@icloud.com</a></p>
+      <p class="small" lang="es">Respondemos en español o en inglés.</p>
+      <p class="small" lang="en">We reply in English or Spanish.</p>
     </div>
   </div>
-  <p class="note" lang="es" style="margin-top:20px">CoveWithin es una herramienta de rutinas y autocuidado, no una terapia ni un tratamiento médico.</p>
-  <p class="note" lang="en" style="margin-top:20px">CoveWithin is a routine and self-care tool, not therapy or medical treatment.</p>
-</div></section>
-
-<footer class="foot"><div class="wrap">
-  <span>© 2026 Moonemy Labs</span>
-  <span><a href="privacy.html"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a> · <a href="support.html"><span lang="es">Soporte</span><span lang="en">Support</span></a> · <a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a></span>
-</div></footer>
+  <div class="wrap legal">
+    <span>© 2026 Moonemy Labs</span>
+    <span lang="es">CoveWithin es una herramienta de rutinas y autocuidado, no una terapia ni un tratamiento médico.</span><span lang="en">CoveWithin is a routine and self-care tool, not therapy or medical treatment.</span>
+  </div>
+</footer>
 </body>
 </html>

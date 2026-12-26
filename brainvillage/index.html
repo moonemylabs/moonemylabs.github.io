@@ -1,54 +1,254 @@
 <!doctype html>
-<html lang="es" data-lang="es">
+<html lang="es" data-lang="es"
+  data-title-es="Brain Village · Juegos tranquilos en una casita de campo · Ayuda"
+  data-title-en="Brain Village · Calm games in a little country house · Help">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brain Village · Soporte / Support</title>
-<link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css">
-<script src="../lang.js"></script>
-<style>.brand img{width:32px;height:32px;border-radius:8px;margin-right:8px;vertical-align:middle}</style>
+<title>Brain Village · Juegos tranquilos en una casita de campo · Ayuda</title>
+<meta name="description" content="Brain Village: cinco juegos tranquilos en una casita de campo para iPad, con letra grande, sonidos suaves y sin apuro. Ayuda y contacto. Brain Village: five calm games in a little country house for iPad, with big letters, gentle sounds and no hurry. Help and contact.">
+<meta name="theme-color" content="#2C2148">
+<link rel="canonical" href="https://moonemylabs.github.io/brainvillage/">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonemy Labs">
+<meta property="og:title" content="Brain Village · Juegos tranquilos en una casita de campo · Ayuda">
+<meta property="og:description" content="Brain Village: cinco juegos tranquilos en una casita de campo para iPad, con letra grande, sonidos suaves y sin apuro. Ayuda y contacto.">
+<meta property="og:url" content="https://moonemylabs.github.io/brainvillage/">
+<meta property="og:image" content="https://moonemylabs.github.io/brainvillage/img/og-brainvillage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brain Village: la casita de campo con techo rojo y las cartas de los juegos.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brain Village · Juegos tranquilos en una casita de campo · Ayuda">
+<meta name="twitter:description" content="Brain Village: cinco juegos tranquilos en una casita de campo para iPad, con letra grande, sonidos suaves y sin apuro. Ayuda y contacto.">
+<meta name="twitter:image" content="https://moonemylabs.github.io/brainvillage/img/og-brainvillage.png">
+<link rel="preload" href="fonts/yeseva-one-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/app-base.css">
+<link rel="stylesheet" href="app.css">
+<script src="../assets/idioma.js"></script>
 </head>
-<body>
-<div class="wrap">
-  <nav class="nav">
-    <a class="brand" href="./"><img src="icon.png" alt="">Brain Village</a>
-    <span class="spacer"></span>
-    <div class="langs" role="group" aria-label="Idioma / Language"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button></div>
-  </nav>
+<body class="app-brainvillage">
+<a class="skip" href="#funciones"><span lang="es">Ir al contenido</span><span lang="en">Skip to content</span></a>
+
+<div class="studio">
+  <div class="wrap studio-in">
+    <a class="home" href="../"><img src="../assets/img/moonemy-mark.svg" alt="" width="22" height="22"><span>Moonemy Labs</span></a>
+    <a class="more" href="../#apps"><span lang="es">Ver todas las apps</span><span lang="en">See all apps</span></a>
+    <div class="langs" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  </div>
 </div>
-<main class="doc">
-<section id="es" lang="es">
-    <h1>Brain Village</h1>
-    <p>Cuatro juegos tranquilos en una casita de campo para iPad: rompecabezas, parejas, sopa de letras y preguntas. Letra grande, sin apuro y sin cuenta.</p>
-    <h2>Ayuda</h2>
-    <p><strong>¿Dónde está Configuración?</strong> En el engranaje, abajo a la derecha del inicio. Pide confirmar con «Entrar» para que no se abra sin querer.</p>
-    <p><strong>¿Cómo pruebo todo?</strong> Toca el letrero del jardín o entra a Configuración › Casa completa y elige «Probar todo gratis 5 días». No se cobra nada; después vuelve sola a la parte gratis.</p>
-    <p><strong>Ya compré la casa completa y no se abre.</strong> En la pantalla de Casa completa, toca «Ya la compré» (o «Restaurar compra» en Configuración) con la misma cuenta de Apple.</p>
-    <p><strong>Las letras se ven pequeñas.</strong> En Configuración, elige «Muy grandes» en Tamaño de los botones.</p>
-    <p><strong>¿Se puede jugar con una mano?</strong> Sí: en Configuración, elige la mano con la que tocas y los juegos se pasan a ese lado.</p>
-    <h2>Contacto</h2>
-    <p>Escríbenos a <a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a>. Respondemos en español o en inglés.</p>
+
+<header class="appnav">
+  <div class="wrap nav">
+    <a class="appname" href="./"><img src="img/icon-256.webp" alt="" width="40" height="40"><span>Brain Village</span></a>
+    <nav class="links" aria-label="Secciones / Sections"><a href="#funciones"><span lang="es">Funciones</span><span lang="en">Features</span></a><a href="#privacidad"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a><a href="#precio"><span lang="es">Precio</span><span lang="en">Pricing</span></a><a href="#ayuda"><span lang="es">Ayuda</span><span lang="en">Help</span></a></nav>
+    <a class="mini" href="https://apps.apple.com/app/id6848937369" rel="noopener">App Store</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow"><span lang="es">iPad · Español e inglés</span><span lang="en">iPad · English and Spanish</span></p>
+        <h1 id="hero-t"><span lang="es">Juegos tranquilos en <mark>una casita de campo</mark></span><span lang="en">Calm games in <mark>a little country house</mark></span></h1>
+        <p class="lead" lang="es">Cinco juegos tranquilos en una casita de campo, con letra grande, sonidos suaves y sin apuro. Pensada para adultos mayores y tan sencilla que un nieto también puede jugar.</p>
+        <p class="lead" lang="en">Five calm games in a little country house, with big letters, gentle sounds and no hurry. Made for older adults and easy enough for a grandchild to join in.</p>
+        <ul class="chips" role="list"><li lang="es">Letra grande</li><li lang="es">Sin apuro</li><li lang="es">Sin cuenta</li><li lang="es">Sin anuncios</li><li lang="en">Big letters</li><li lang="en">No rush</li><li lang="en">No account</li><li lang="en">No ads</li></ul>
+        <div class="cta"><a class="btn primary" href="https://apps.apple.com/app/id6848937369" rel="noopener"><span lang="es">Descárgala en la App Store</span><span lang="en">Download on the App Store</span></a><a class="btn line" href="#funciones"><span lang="es">Ver cómo funciona</span><span lang="en">See how it works</span></a></div>
+        
+      </div>
+      <div class="hero-art"><div class="house"><img lang="es" class="big" src="img/01-inicio-es.webp" alt="Inicio de Brain Village: la casita de campo y las cartas de los cinco juegos." width="1100" height="825"><img lang="en" class="big" src="img/01-inicio-en.webp" alt="Brain Village home: the country house and the cards for the five games." width="1100" height="825"></div></div>
+    </div>
   </section>
-<section id="en" lang="en">
-    <h1>Brain Village</h1>
-    <p>Four calm games in a little country house for iPad: jigsaw, pairs, word search and questions. Big letters, no rush and no account.</p>
-    <h2>Help</h2>
-    <p><strong>Where are the Settings?</strong> Behind the gear at the bottom right of the home screen. It asks you to tap “Enter” so it doesn't open by accident.</p>
-    <p><strong>How do I try everything?</strong> Tap the garden sign, or go to Settings › Whole House and choose “Try everything free for 5 days”. There is no charge; afterward the app goes back to the free part on its own.</p>
-    <p><strong>I bought the Whole House and it isn't unlocked.</strong> On the Whole House screen, tap “I already bought it” (or “Restore purchase” in Settings) with the same Apple Account.</p>
-    <p><strong>The letters look small.</strong> In Settings, choose “Extra large” under Button size.</p>
-    <p><strong>Can I play with one hand?</strong> Yes: in Settings, choose the hand you use and the games move to that side.</p>
-    <h2>Contact</h2>
-    <p>Write to us at <a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a>. We answer in English or Spanish.</p>
+
+  <section class="band" aria-label="Brain Village">
+    <div class="wrap" data-reveal><p lang="es">Para jugar con calma, <mark>a tu ritmo</mark>. Equivocarse no pasa nada.</p><p lang="en">Play calmly, <mark>at your own pace</mark>. A wrong tap is no problem.</p></div>
+  </section>
+
+  <section class="features" id="funciones" aria-labelledby="f-t">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow"><span lang="es">Qué hace</span><span lang="en">What it does</span></p>
+        <h2 id="f-t"><span lang="es">Cinco juegos, <mark>sin relojes</mark></span><span lang="en">Five games, <mark>no timers</mark></span></h2>
+      </div>
+      <article class="row wide" data-reveal>
+        <figure class="shot "><img lang="es" src="img/02-rompecabezas-es.webp" alt="Rompecabezas de un paisaje del mar con piezas a un lado." width="1100" height="825" loading="lazy" decoding="async"><img lang="en" src="img/02-rompecabezas-en.webp" alt="Jigsaw of a sea landscape with pieces on the side." width="1100" height="825" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">01</p>
+          <h3><span lang="es">El rompecabezas</span><span lang="en">The jigsaw</span></h3>
+          <p lang="es">24 paisajes ilustrados, de 4 a 30 piezas.</p><p lang="en">24 illustrated landscapes, from 4 to 30 pieces.</p>
+        </div>
+      </article>
+      <article class="row flip wide" data-reveal>
+        <figure class="shot "><img lang="es" src="img/03-parejas-es.webp" alt="Juego de parejas con cartas grandes." width="1100" height="825" loading="lazy" decoding="async"><img lang="en" src="img/03-parejas-en.webp" alt="Pairs game with big cards." width="1100" height="825" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">02</p>
+          <h3><span lang="es">Las parejas</span><span lang="en">Pairs</span></h3>
+          <p lang="es">Voltea las cartas y encuentra los dibujos iguales.</p><p lang="en">Turn over the cards and find the matching pictures.</p>
+        </div>
+      </article>
+      <article class="row wide" data-reveal>
+        <figure class="shot "><img lang="es" src="img/04-sopa-es.webp" alt="Sopa de letras con letras grandes y el tema La música." width="1100" height="825" loading="lazy" decoding="async"><img lang="en" src="img/04-sopa-en.webp" alt="Word search with big letters on the theme Music." width="1100" height="825" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">03</p>
+          <h3><span lang="es">La sopa de letras</span><span lang="en">Word search</span></h3>
+          <p lang="es">Letras grandes, por temas: el campo, la cocina, los animales y más.</p><p lang="en">Large letters, by theme: the countryside, the kitchen, animals and more.</p>
+        </div>
+      </article>
+      <article class="row flip wide" data-reveal>
+        <figure class="shot "><img lang="es" src="img/05-preguntas-es.webp" alt="Pregunta sobre un dibujo de un faro: de qué color es el sol." width="1100" height="825" loading="lazy" decoding="async"><img lang="en" src="img/05-preguntas-en.webp" alt="Question about a lighthouse picture: what color is the sun." width="1100" height="825" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">04</p>
+          <h3><span lang="es">Las preguntas</span><span lang="en">Questions</span></h3>
+          <p lang="es">Mira una imagen y responde preguntas sencillas sobre ella.</p><p lang="en">Look at a picture and answer simple questions about it.</p>
+        </div>
+      </article>
+      <article class="row wide" data-reveal>
+        <figure class="shot "><img lang="es" src="img/08-sudoku-es.webp" alt="Sudoku de 6 por 6 con casillas grandes y los números a un lado." width="1100" height="825" loading="lazy" decoding="async"><img lang="en" src="img/08-sudoku-en.webp" alt="6 by 6 sudoku with big squares and the numbers on the side." width="1100" height="825" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">05</p>
+          <h3><span lang="es">El sudoku</span><span lang="en">Sudoku</span></h3>
+          <p lang="es">Casillas grandes, de 4 × 4 a 9 × 9. Un número que no va nunca se escribe y la app te dice por qué.</p><p lang="en">Big squares, from 4 × 4 to 9 × 9. A number that doesn't fit is never written, and the app tells you why.</p>
+        </div>
+      </article>
+      <article class="row flip wide" data-reveal>
+        <figure class="shot "><img lang="es" src="img/09-inicio-noche-es.webp" alt="La casita de noche, con estrellas y luces en las ventanas." width="1100" height="825" loading="lazy" decoding="async"><img lang="en" src="img/09-inicio-noche-en.webp" alt="The house at night, with stars and lights in the windows." width="1100" height="825" loading="lazy" decoding="async"></figure>
+        <div class="txt">
+          <p class="num">06</p>
+          <h3><span lang="es">Una casita acogedora</span><span lang="en">A cozy home</span></h3>
+          <p lang="es">La casita te recibe cada día y cambia con la hora: mañana, tarde, atardecer y noche con estrellas. Toca la puerta, la chimenea, las ventanas, el sol y las gallinas: cada uno tiene su sonido.</p><p lang="en">The house greets you every day and changes with the time: morning, afternoon, sunset and a starry night. Tap the door, the chimney, the windows, the sun and the hens: each one has its own sound.</p>
+        </div>
+      </article>
+      <div class="tiles">
+        <article class="tile" data-reveal>
+          <h3><span lang="es">Jugar juntos</span><span lang="en">Play together</span></h3>
+          <p lang="es">Un modo para dos personas por turnos en el mismo iPad.</p><p lang="en">A mode for two people taking turns on the same iPad.</p>
+        </article>
+        <article class="tile" data-reveal>
+          <h3><span lang="es">Leer en voz alta</span><span lang="en">Read aloud</span></h3>
+          <p lang="es">La app puede leerte las preguntas. Y cada juego se explica en tres pasos cortos.</p><p lang="en">The app can read the questions for you. And every game explains itself in three short steps.</p>
+        </article>
+        <article class="tile" data-reveal>
+          <h3><span lang="es">Fácil de usar</span><span lang="en">Made to be easy</span></h3>
+          <p lang="es">Letra y botones grandes, con una opción muy grande. Juega con las dos manos o con una: los juegos se pasan al lado que prefieras.</p><p lang="en">Big letters and big buttons, with an extra-large option. Play with both hands or with one: the games move to the side you prefer.</p>
+        </article>
+        <article class="tile" data-reveal>
+          <h3><span lang="es">Tranquilo o Reto</span><span lang="en">Calm or Challenge</span></h3>
+          <p lang="es">Elige Tranquilo para jugar sin presión, o Reto para más piezas, más cartas y palabras en todas las direcciones.</p><p lang="en">Choose Calm for a relaxed game, or Challenge for more pieces, more cards and words in every direction.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="priv" id="privacidad" aria-labelledby="p-t">
+    <div class="wrap priv-in">
+      <div data-reveal>
+        <p class="eyebrow"><span lang="es">Privacidad</span><span lang="en">Privacy</span></p>
+        <h2 id="p-t"><span lang="es">Todo se queda <mark>en tu iPad</mark></span><span lang="en">Everything stays <mark>on your iPad</mark></span></h2>
+        <p class="sub" lang="es">Lo que guardas se queda en tu iPad. No hay cuenta y nadie de Moonemy Labs puede verlo.</p>
+        <p class="sub" lang="en">What you save stays on your iPad. There is no account and nobody at Moonemy Labs can see it.</p>
+        <p class="sub"><a href="privacy.html"><span lang="es">Lee la política de privacidad</span><span lang="en">Read the privacy policy</span></a></p>
+        
+      </div>
+      <ul class="checks" role="list">
+        <li data-reveal><h3><span lang="es">Sin cuenta</span><span lang="en">No account</span></h3><p lang="es">No hay que registrarse ni recordar contraseñas.</p><p lang="en">No sign-up and no passwords to remember.</p></li>
+        <li data-reveal><h3><span lang="es">Sin anuncios</span><span lang="en">No ads</span></h3><p lang="es">Nada interrumpe el juego.</p><p lang="en">Nothing interrupts the game.</p></li>
+        <li data-reveal><h3><span lang="es">Sin rastreo</span><span lang="en">No tracking</span></h3><p lang="es">No usa analítica ni herramientas de seguimiento.</p><p lang="en">No analytics and no tracking tools.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="price" id="precio" aria-labelledby="pr-t">
+    <div class="wrap">
+      <div class="sec-head center" data-reveal>
+        <p class="eyebrow"><span lang="es">Precio</span><span lang="en">Pricing</span></p>
+        <h2 id="pr-t"><span lang="es">Gratis para empezar. <mark>La casa completa, con un solo pago.</mark></span><span lang="en">Free to start. <mark>The Whole House, with one payment.</mark></span></h2>
+      </div>
+      <div class="plans">
+        <article class="plan" data-reveal>
+          <h3><span lang="es">Gratis</span><span lang="en">Free</span></h3>
+          <ul role="list" lang="es"><li>6 paisajes y varios temas en cada juego</li><li>Prueba todo gratis por 5 días</li><li>Al terminar la prueba, vuelve sola a la parte gratis</li></ul><ul role="list" lang="en"><li>6 landscapes and several themes in every game</li><li>Try everything free for 5 days</li><li>After the trial, the app goes back to the free part on its own</li></ul>
+        </article>
+        <article class="plan plus" data-reveal><p class="badge"><span lang="es">Un solo pago</span><span lang="en">One payment</span></p>
+          <h3><span lang="es">Casa completa</span><span lang="en">Whole House</span></h3>
+          <ul role="list" lang="es"><li>Todos los paisajes, temas y niveles</li><li>Sin suscripción ni anuncios</li><li>Con Compartir en familia, una compra sirve para toda la familia</li></ul><ul role="list" lang="en"><li>All landscapes, themes and levels</li><li>No subscription and no ads</li><li>With Family Sharing, one purchase works for the whole family</li></ul>
+        </article>
+      </div>
+      <p class="price-note" lang="es">La App Store muestra el precio en tu moneda.</p><p class="price-note" lang="en">The App Store shows the price in your currency.</p>
+    </div>
+  </section>
+
+  <section class="faq" id="ayuda" aria-labelledby="q-t">
+    <div class="wrap faq-in">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow"><span lang="es">Ayuda y contacto</span><span lang="en">Help and contact</span></p>
+        <h2 id="q-t"><span lang="es">¿Necesitas ayuda?</span><span lang="en">Need help?</span></h2>
+        <p class="sub" lang="es">¿Otra duda? Escríbenos a <a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a>.</p>
+        <p class="sub" lang="en">Another question? Write to <a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a>.</p>
+      </div>
+      <div class="qa">
+        <section class="help" id="es" lang="es" aria-label="Ayuda">
+          <h3>Ayuda</h3>
+          <p>Cuatro juegos tranquilos en una casita de campo para iPad: rompecabezas, parejas, sopa de letras y preguntas. Letra grande, sin apuro y sin cuenta.</p>
+          <p><strong>¿Dónde está Configuración?</strong> En el engranaje, abajo a la derecha del inicio. Pide confirmar con «Entrar» para que no se abra sin querer.</p>
+          <p><strong>¿Cómo pruebo todo?</strong> Toca el letrero del jardín o entra a Configuración › Casa completa y elige «Probar todo gratis 5 días». No se cobra nada; después vuelve sola a la parte gratis.</p>
+          <p><strong>Ya compré la casa completa y no se abre.</strong> En la pantalla de Casa completa, toca «Ya la compré» (o «Restaurar compra» en Configuración) con la misma cuenta de Apple.</p>
+          <p><strong>Las letras se ven pequeñas.</strong> En Configuración, elige «Muy grandes» en Tamaño de los botones.</p>
+          <p><strong>¿Se puede jugar con una mano?</strong> Sí: en Configuración, elige la mano con la que tocas y los juegos se pasan a ese lado.</p>
+          <h3>Contacto</h3>
+          <p>Escríbenos a <a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a>. Respondemos en español o en inglés.</p>
+        </section>
+        <section class="help" id="en" lang="en" aria-label="Help">
+          <h3>Help</h3>
+          <p>Four calm games in a little country house for iPad: jigsaw, pairs, word search and questions. Big letters, no rush and no account.</p>
+          <p><strong>Where are the Settings?</strong> Behind the gear at the bottom right of the home screen. It asks you to tap “Enter” so it doesn't open by accident.</p>
+          <p><strong>How do I try everything?</strong> Tap the garden sign, or go to Settings › Whole House and choose “Try everything free for 5 days”. There is no charge; afterward the app goes back to the free part on its own.</p>
+          <p><strong>I bought the Whole House and it isn't unlocked.</strong> On the Whole House screen, tap “I already bought it” (or “Restore purchase” in Settings) with the same Apple Account.</p>
+          <p><strong>The letters look small.</strong> In Settings, choose “Extra large” under Button size.</p>
+          <p><strong>Can I play with one hand?</strong> Yes: in Settings, choose the hand you use and the games move to that side.</p>
+          <h3>Contact</h3>
+          <p>Write to us at <a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a>. We answer in English or Spanish.</p>
+        </section>
+      </div>
+    </div>
   </section>
 </main>
-<footer class="foot"><div class="wrap">
-  <span>© 2026 Moonemy Labs</span>
-  <span><a href="./"><span lang="es">Soporte</span><span lang="en">Support</span></a> · <a href="privacy.html"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a></span>
-</div></footer>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="../assets/img/moonemy-mark.svg" alt="" width="44" height="44">
+      <div>
+        <p class="name"><a href="../">Moonemy Labs</a></p>
+        <p lang="es">Brain Village es una app de Moonemy Labs, un estudio independiente.</p>
+        <p lang="en">Brain Village is an app by Moonemy Labs, an independent studio.</p>
+      </div>
+    </div>
+    <nav aria-label="Brain Village">
+      <p class="fh">Brain Village</p>
+      <ul role="list" class="legal-links"><li><a href="./#ayuda"><span lang="es">Soporte</span><span lang="en">Support</span></a></li><li><a href="privacy.html"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a></li></ul>
+    </nav>
+    <nav aria-label="Apps">
+      <p class="fh"><span lang="es">Más apps</span><span lang="en">More apps</span></p>
+      <ul role="list"><li><a href="../plumo/">Plumo</a></li><li><a href="../covewithin/">CoveWithin</a></li><li><a href="../focusuniverse/">Focus Universe</a></li><li><a href="../brainvillage/" aria-current="page">Brain Village</a></li><li><a href="../paperduck/">Paperduck</a></li></ul>
+    </nav>
+    <div>
+      <p class="fh"><span lang="es">Contacto</span><span lang="en">Contact</span></p>
+      <p><a href="mailto:moonemylabs@icloud.com?subject=Brain%20Village">moonemylabs@icloud.com</a></p>
+      <p class="small" lang="es">Respondemos en español o en inglés.</p>
+      <p class="small" lang="en">We reply in English or Spanish.</p>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 Moonemy Labs</span>
+    <span lang="es">Brain Village es un juego. No es un producto de salud.</span><span lang="en">Brain Village is a game. It is not a health product.</span>
+  </div>
+</footer>
 </body>
 </html>

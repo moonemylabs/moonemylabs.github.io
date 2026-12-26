@@ -1,0 +1,45 @@
+/* Focus Universe: espacio oscuro, pixel art, Press Start 2P y Space Grotesk */
+@font-face { font-family: "Press Start 2P"; src: url("fonts/press-start-2p-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-700.woff2") format("woff2"); font-weight: 700 800; font-display: swap; }
+:root {
+  --bg: #06040F; --surface: #110B24; --ink: #F3EFFF; --muted: #C3BCE0; --line: rgba(255,255,255,.12);
+  --accent: #8E3FD6; --accent-ink: #FFFFFF; --mark: transparent; --mark-ink: #FFD54A;
+  --badge: #FFD54A; --badge-ink: #06040F;
+  --band-bg: #120A2A; --band-ink: #F3EFFF; --band-mark-ink: #FFD54A;
+  --priv-bg: #0B0720; --priv-ink: #F3EFFF; --priv-muted: #C3BCE0; --priv-card: rgba(157,78,221,.12); --priv-line: rgba(157,78,221,.35); --priv-check: #00E5CC;
+  --price-bg: #0B0720; --shot-bg: #160E33; --eyebrow: #00E5CC;
+  --head: "Press Start 2P", ui-monospace, monospace; --body: "Space Grotesk", -apple-system, sans-serif;
+  --head-weight: 400; --head-track: 0; --head-line: 1.4; --h1: clamp(28px, 3.7vw, 50px);
+}
+mark { padding: 0; }
+body { background-color: #06040F;
+  background-image: radial-gradient(1.5px 1.5px at 10% 12%, rgba(255,255,255,.7), transparent 60%), radial-gradient(1.5px 1.5px at 30% 40%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(2px 2px at 72% 18%, rgba(255,255,255,.6), transparent 60%), radial-gradient(1.5px 1.5px at 88% 60%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1.5px 1.5px at 55% 85%, rgba(255,255,255,.45), transparent 60%), radial-gradient(1.5px 1.5px at 18% 78%, rgba(255,255,255,.5), transparent 60%);
+  background-size: 640px 640px; }
+.hero { background: radial-gradient(60% 70% at 75% 50%, rgba(157,78,221,.28), transparent 70%), radial-gradient(40% 50% at 20% 90%, rgba(0,229,204,.12), transparent 70%); }
+.appnav { background: rgba(6,4,15,.86); }
+.appname { font-size: 13px; line-height: 1.4; }
+.sec-head h2 { font-size: clamp(22px, 2.8vw, 36px); line-height: 1.45; }
+.txt h3, .plan h3, .tile h3 { font-size: clamp(16px, 1.6vw, 20px); line-height: 1.5; }
+.priv h2 { font-size: clamp(22px, 3vw, 38px); line-height: 1.45; }
+.band p { font-size: clamp(18px, 2.2vw, 28px); line-height: 1.6; }
+.checks h3 { font-family: var(--head); font-weight: 400; font-size: 14px; line-height: 1.6; }
+.qa summary { font-size: 19px; }
+.btn.primary { box-shadow: 0 0 0 2px #B57BEA, 0 0 24px rgba(157,78,221,.5); }
+.btn.line { box-shadow: inset 0 0 0 2px #F3EFFF; }
+.mini.soon { box-shadow: inset 0 0 0 1.5px #F3EFFF; color: #F3EFFF; }
+.fan { position: relative; height: 620px; }
+.fan img { position: absolute; width: 44%; border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.6), 0 0 0 1px rgba(157,78,221,.4); }
+.fan .c { left: 28%; top: 0; z-index: 2; animation: drift 8s ease-in-out infinite; }
+.fan .l { left: 0; top: 70px; transform: rotate(-7deg); }
+.fan .r { right: 0; top: 70px; transform: rotate(7deg); }
+@keyframes drift { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+.shot { background: radial-gradient(70% 70% at 50% 40%, rgba(157,78,221,.35), rgba(22,14,51,1) 75%); border: 1px solid rgba(157,78,221,.3); }
+.shot img { box-shadow: 0 22px 44px rgba(0,0,0,.6); }
+.qa details p a, .faq .sub a { color: #00E5CC; }
+.plan.plus { background: #2A1450; border: 1px solid #8E3FD6; }
+@media (max-width: 1000px) { .fan { height: 560px; max-width: 520px; margin: 0 auto; } }
+@media (max-width: 640px) { .fan { height: 430px; } .fan img { width: 48%; } .fan .c { left: 26%; } }

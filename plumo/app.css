@@ -1,0 +1,34 @@
+/* Plumo: crema, azul tinta, lila y Patrick Hand (identidad propia de Plumo) */
+@font-face { font-family: "Patrick Hand"; src: url("fonts/patrick-hand-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jakarta"; src: url("fonts/plus-jakarta-sans-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Jakarta"; src: url("fonts/plus-jakarta-sans-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito-700.woff2") format("woff2"); font-weight: 700 800; font-display: swap; }
+:root {
+  --bg: #FFF8F0; --surface: #FFFFFF; --ink: #2E3A6B; --muted: #4F5780; --line: #EEE4D8;
+  --accent: #2E3A6B; --accent-ink: #FFFFFF; --mark: transparent; --mark-ink: #604AA0;
+  --badge: #CDB8F0; --badge-ink: #2E3A6B;
+  --band-bg: #2E3A6B; --band-ink: #FFF8F0; --band-mark-ink: #D9C9F5;
+  --priv-bg: #EFE7FB; --priv-ink: #2E3A6B; --priv-muted: #4A527A; --priv-card: #FFFFFF; --priv-line: #E0D3F5; --priv-check: #CDB8F0;
+  --price-bg: #FBF1E6; --shot-bg: #F3ECFB; --eyebrow: #604AA0;
+  --head: "Patrick Hand", "Bradley Hand", cursive; --body: "Nunito", -apple-system, sans-serif;
+  --head-weight: 400; --head-track: 0; --head-line: 1.05; --h1: clamp(58px, 7.6vw, 104px);
+}
+mark { padding: 0; }
+.eyebrow, .num, .chips li, .btn, .mini, .links a, .badge { font-family: "Jakarta", "Nunito", sans-serif; }
+.checks h3 { font-family: "Patrick Hand", cursive; font-weight: 400; font-size: 26px; }
+.qa summary { font-family: "Patrick Hand", cursive; font-weight: 400; font-size: 25px; }
+.plan h3, .tile h3 { font-size: 34px; }
+.stack { position: relative; padding: 0 0 40px 60px; }
+.stack .big { width: 100%; border-radius: 28px; box-shadow: 0 26px 60px rgba(46,58,107,.18); }
+.stack .small { position: absolute; left: 0; bottom: 0; width: 34%; border-radius: 22px; box-shadow: 0 22px 44px rgba(46,58,107,.24); }
+.stack .mascot { position: absolute; right: -24px; top: -40px; width: 130px; transform: rotate(10deg); animation: sway 6s ease-in-out infinite; }
+@keyframes sway { 0%,100% { rotate: 0deg; } 50% { rotate: -5deg; } }
+.row:nth-of-type(5n+1) .shot { background: #FFE8DE; }
+.row:nth-of-type(5n+2) .shot { background: #F0E8FC; }
+.row:nth-of-type(5n+3) .shot { background: #E2F4EC; }
+.row:nth-of-type(5n+4) .shot { background: #FFF2CC; }
+.row:nth-of-type(5n+5) .shot { background: #E4F0FC; }
+.shot img { max-height: 600px; }
+.priv-art { width: 150px; }
+@media (max-width: 640px) { .stack { padding: 0 0 30px 30px; } .stack .mascot { width: 88px; right: -6px; top: -30px; } }

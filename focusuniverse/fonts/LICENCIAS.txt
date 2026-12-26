@@ -1,0 +1,7 @@
+Fuentes incluidas / Bundled fonts. SIL Open Font License 1.1 (https://openfontlicense.org).
+Convertidas a WOFF2 sin cambios en los glifos / converted to WOFF2 with no glyph changes.
+
+- press-start-2p-400: Copyright 2012 The Press Start 2P Project Authors (cody@zone38.net), with Reserved Font Name "Press Start 2P"
+- space-grotesk-400: Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+- space-grotesk-500: Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+- space-grotesk-700: Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
