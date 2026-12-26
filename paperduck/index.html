@@ -1,55 +1,350 @@
 <!doctype html>
-<html lang="es" data-l="es">
+<html lang="es" data-lang="es"
+  data-title-es="Paperduck · Tus papeles, en orden"
+  data-title-en="Paperduck · Your paperwork, handled">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paperduck · Tus papeles, en orden</title>
-<meta name="description" content="Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. Sin cuenta. Un solo pago.">
-<link rel="icon" href="favicon.png">
-<link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="paperduck.css">
-<script>
-(function(){var l=(navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en';
-function set(x){document.documentElement.setAttribute('data-l',x);document.documentElement.lang=x;
-document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===x?'true':'false')});}
-set(l);document.addEventListener('DOMContentLoaded',function(){set(l);document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){l=b.dataset.v;set(l)})})});})();
-</script>
+<meta name="description" content="Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. Sin cuenta. Un solo pago. Paperduck reads, explains and organizes your letters, bills and notices on your iPhone.">
+<meta name="theme-color" content="#88AAF2">
+<link rel="canonical" href="https://moonemylabs.github.io/paperduck/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonemy Labs">
+<meta property="og:title" content="Paperduck · Tus papeles, en orden">
+<meta property="og:description" content="Lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. Sin cuenta. Un solo pago.">
+<meta property="og:url" content="https://moonemylabs.github.io/paperduck/">
+<meta property="og:image" content="https://moonemylabs.github.io/paperduck/img/og-paperduck.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paperduck: un patito amarillo con una hoja y el texto Tus papeles, en orden.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paperduck · Tus papeles, en orden">
+<meta name="twitter:description" content="Lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. Sin cuenta. Un solo pago.">
+<meta name="twitter:image" content="https://moonemylabs.github.io/paperduck/img/og-paperduck.png">
+
+<link rel="preload" href="fonts/bricolage-grotesque-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-grotesque-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
+<script src="idioma.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <nav class="nav"><a href="./"><img src="logo.svg" alt="Paperduck"></a><span class="spacer"></span>
-    <div class="langs" role="group" aria-label="Idioma / Language"><button data-v="es" aria-pressed="true">ES</button> <button data-v="en" aria-pressed="false">EN</button></div></nav>
-  <section class="hero">
-    <div>
-      <h1 lang="es">Tus papeles, <span class="marca">en orden</span>.</h1>
-      <h1 lang="en">Your paperwork, <span class="marca">handled</span>.</h1>
-      <p class="lead" lang="es">Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. No hace los trámites por ti: tú decides qué hacer.</p>
-      <p class="lead" lang="en">Paperduck reads, explains and organizes your letters, bills and notices on your iPhone. It does not do the paperwork for you: you decide what to do.</p>
+<a class="skip" href="#funciones"><span lang="es">Ir al contenido</span><span lang="en">Skip to content</span></a>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="logo" href="./"><img src="img/logo.svg" alt="Paperduck" width="1760" height="420"></a>
+    <nav class="links" aria-label="Secciones / Sections">
+      <a href="#funciones"><span lang="es">Funciones</span><span lang="en">Features</span></a>
+      <a href="#privacidad"><span lang="es">Privacidad</span><span lang="en">Privacy</span></a>
+      <a href="#precio"><span lang="es">Precio</span><span lang="en">Pricing</span></a>
+      <a href="#preguntas"><span lang="es">Preguntas</span><span lang="en">FAQ</span></a>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button>
     </div>
-    <img src="icon.png" alt="">
+  </div>
+</header>
+
+<main>
+  <!-- Portada -->
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="pill-soon"><span class="dot" aria-hidden="true"></span><span lang="es">Próximamente en la App Store · iPhone</span><span lang="en">Coming soon to the App Store · iPhone</span></p>
+        <h1 id="hero-t">
+          <span lang="es">Tus papeles, <mark>en orden</mark>.</span>
+          <span lang="en">Your paperwork, <mark>handled</mark>.</span>
+        </h1>
+        <p class="lead" lang="es">Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. No hace los trámites por ti: tú decides qué hacer.</p>
+        <p class="lead" lang="en">Paperduck reads, explains and organizes your letters, bills and notices on your iPhone. It does not do the paperwork for you: you decide what to do.</p>
+        <ul class="chips" role="list">
+          <li lang="es">Sin cuenta</li><li lang="es">Sin anuncios</li><li lang="es">Un solo pago</li><li lang="es">En Familia</li>
+          <li lang="en">No account</li><li lang="en">No ads</li><li lang="en">One payment</li><li lang="en">Family Sharing</li>
+        </ul>
+        <div class="cta">
+          <span class="btn disabled" aria-disabled="true"><span lang="es">Pronto en la App Store</span><span lang="en">Coming soon to the App Store</span></span>
+          <a class="btn line" href="#funciones"><span lang="es">Ver cómo funciona</span><span lang="en">See how it works</span></a>
+        </div>
+      </div>
+
+      <div class="stage" aria-label="Pantallas de Paperduck / Paperduck screens">
+        <figure class="ph ph-l">
+          <img lang="es" src="img/patito-es.webp" alt="Pregúntale al patito: cuánto pagué de agua este año, con la respuesta y los tres recibos de donde sale." width="600" height="1305">
+          <img lang="en" src="img/patito-en.webp" alt="Ask the duck: how much did I pay for water this year, with the answer and the three bills it comes from." width="600" height="1305">
+        </figure>
+        <figure class="ph ph-c">
+          <img class="duck-peek" src="img/patito_asomado.svg" alt="" width="220" height="200">
+          <img lang="es" src="img/resultado-es.webp" alt="Explicación de una factura de agua en inglés: fecha límite 15 de enero, 84.50 dólares, con botón para confirmar y recibir un recordatorio." width="600" height="1305">
+          <img lang="en" src="img/resultado-en.webp" alt="Explanation of a water bill: deadline January 15, $84.50, with a button to confirm and get a reminder." width="600" height="1305">
+        </figure>
+        <figure class="ph ph-r">
+          <img lang="es" src="img/calendario-es.webp" alt="Calendario en lista: pagos agrupados por semana con su monto." width="600" height="1305">
+          <img lang="en" src="img/calendario-en.webp" alt="Calendar list: payments grouped by week with their amounts." width="600" height="1305">
+        </figure>
+      </div>
+    </div>
   </section>
-  <main class="hoja">
-    <ul class="puntos">
-      <li lang="es"><b>¿Una carta en inglés?</b> Te la explica en español, con la línea original de cada dato.</li>
-      <li lang="en"><b>A letter in English?</b> It explains it in Spanish or English, with the original line for each detail.</li>
-      <li lang="es"><b>Tus papeles, conectados.</b> Se agrupan por remitente y te avisa si un monto cambió o si dos pagos caen en la misma semana.</li>
-      <li lang="en"><b>Your papers, connected.</b> Grouped by sender, with a notice when an amount changed or two payments fall in the same week.</li>
-      <li lang="es"><b>¿Qué hago primero?</b> Tus pendientes por fecha y monto, con recordatorios cuando tú confirmas la fecha.</li>
-      <li lang="en"><b>What do I do first?</b> What is pending by date and amount, with reminders once you confirm the date.</li>
-      <li lang="es"><b>Todo en tu iPhone.</b> Sin cuenta, sin anuncios, sin rastreo. Tus documentos no se suben a internet.</li>
-      <li lang="en"><b>All on your iPhone.</b> No account, no ads, no tracking. Your documents are not uploaded.</li>
-      <li lang="es"><b>Un solo pago.</b> Gratis para empezar. Paperduck Plus es una compra única que se comparte con tu familia.</li>
-      <li lang="en"><b>One payment.</b> Free to start. Paperduck Plus is a one-time purchase shared with your family.</li>
-    </ul>
-    <p class="nota" lang="es">Paperduck no da consejos financieros, legales ni fiscales. Explica lo que dice el documento.</p>
-    <p class="nota" lang="en">Paperduck does not give financial, legal or tax advice. It explains what the document says.</p>
-    <p lang="es"><span class="boton" aria-disabled="true">Pronto en la App Store</span></p>
-    <p lang="en"><span class="boton" aria-disabled="true">Coming soon to the App Store</span></p>
-  </main>
-  <footer class="pie">
-    <span lang="es"><a href="privacidad.html">Privacidad</a><a href="soporte.html">Soporte</a><a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a> © 2026 Moonemy Labs</span>
-    <span lang="en"><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a> © 2026 Moonemy Labs</span>
-  </footer>
-</div>
+
+  <!-- Frase -->
+  <section class="band" aria-label="Paperduck">
+    <div class="wrap band-in" data-reveal>
+      <p lang="es">¿Te llegó una carta en inglés? Paperduck te la explica <mark>en español</mark>, la guarda junto a las demás del mismo remitente y te muestra <mark>qué vence primero</mark>.</p>
+      <p lang="en">Got a letter in English? Paperduck explains it <mark>in plain words</mark>, saves it with the others from the same sender and shows <mark>what is due first</mark>.</p>
+    </div>
+  </section>
+
+  <!-- Funciones -->
+  <section class="features" id="funciones" aria-labelledby="f-t">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow"><span lang="es">Qué hace</span><span lang="en">What it does</span></p>
+        <h2 id="f-t"><span lang="es">Escanea el papel. Paperduck te dice <mark>qué es</mark>.</span><span lang="en">Scan the paper. Paperduck tells you <mark>what it is</mark>.</span></h2>
+        <p class="sub" lang="es">Escanea varias páginas, elige una foto o un PDF, o compártelo desde otra app. Te dice con palabras sencillas qué es, quién lo envía, qué te piden, la fecha límite y los montos.</p>
+        <p class="sub" lang="en">Scan several pages, choose a photo or a PDF, or share it from another app. It tells you in plain words what it is, who sent it, what they ask for, the due date and the amounts.</p>
+      </div>
+
+      <article class="row" data-reveal>
+        <figure class="shot">
+          <img lang="es" src="img/prueba-es.webp" alt="Cada dato con su línea original: monto, fecha límite y cargo por atraso, cada uno con la línea resaltada de la carta." width="600" height="1305" loading="lazy">
+          <img lang="en" src="img/prueba-en.webp" alt="Each detail with its original line: amount, deadline and late fee, each with the highlighted line from the letter." width="600" height="1305" loading="lazy">
+        </figure>
+        <div class="txt">
+          <p class="num">01</p>
+          <h3><span lang="es">Cada dato, <mark>con su línea original</mark></span><span lang="en">Every fact shows <mark>where it came from</mark></span></h3>
+          <p lang="es">La explicación muestra la línea del documento de donde salió cada monto y cada fecha, para que lo revises. Puedes leerla o escucharla en voz alta, y ver el original cuando quieras.</p>
+          <p lang="en">The explanation shows the line of the document each amount and date came from, so you can check it. Read it or listen to it aloud, and see the original whenever you want.</p>
+          <p class="fine" lang="es">Una carta en inglés se puede explicar en español, y al revés.</p>
+          <p class="fine" lang="en">A letter in English can be explained in Spanish, and the other way around.</p>
+        </div>
+      </article>
+
+      <article class="row flip" data-reveal>
+        <figure class="shot">
+          <img lang="es" src="img/patito-es.webp" alt="Chat con el patito: la respuesta 181.10 dólares y los tres recibos de agua de donde sale." width="600" height="1305" loading="lazy">
+          <img lang="en" src="img/patito-en.webp" alt="Duck chat: the answer $181.10 and the three water bills it comes from." width="600" height="1305" loading="lazy">
+          <img class="duck-side" src="img/patito_mini.svg" alt="" width="120" height="100" loading="lazy">
+        </figure>
+        <div class="txt">
+          <p class="num">02</p>
+          <h3><span lang="es"><mark>Pregúntale al patito</mark></span><span lang="en"><mark>Ask the duck</mark></span></h3>
+          <p lang="es">Haz preguntas sobre tus papeles. El patito responde solo con lo que dicen, y te muestra la línea de donde sale cada dato.</p>
+          <p lang="en">Ask questions about your papers. The duck answers only with what they say, and shows the line each detail comes from.</p>
+          <p class="fine" lang="es">Si algo no está en tus papeles, te lo dice. No decide por ti.</p>
+          <p class="fine" lang="en">If something isn't in your papers, it tells you. It doesn't decide for you.</p>
+        </div>
+      </article>
+
+      <article class="row" data-reveal>
+        <figure class="shot">
+          <img lang="es" src="img/calendario-es.webp" alt="Calendario en lista con los pagos de cada semana." width="600" height="1305" loading="lazy">
+          <img lang="en" src="img/calendario-en.webp" alt="Calendar list with each week's payments." width="600" height="1305" loading="lazy">
+        </figure>
+        <div class="txt">
+          <p class="num">03</p>
+          <h3><span lang="es">Lo que vence, <mark>en un vistazo</mark></span><span lang="en">See what's due, <mark>at a glance</mark></span></h3>
+          <p lang="es">Tus fechas en un calendario, por semana y con su monto. Agrégalas al Calendario de tu iPhone y confirma la fecha límite para recibir un recordatorio.</p>
+          <p lang="en">Your due dates on a calendar, by week and with their amounts. Add them to the Calendar on your iPhone and confirm the due date to get a reminder.</p>
+          <p class="fine" lang="es">"¿Qué hago primero?" muestra tus pendientes por fecha y monto, con el motivo. Tú decides el orden.</p>
+          <p class="fine" lang="en">"What do I do first?" lists what is pending by date and amount, with the reason. You choose the order.</p>
+        </div>
+      </article>
+
+      <article class="row flip" data-reveal>
+        <figure class="shot">
+          <img lang="es" src="img/red-es.webp" alt="Detalle del remitente Agua: gráfica de montos y aviso de que diciembre subió frente al promedio." width="600" height="1305" loading="lazy">
+          <img lang="en" src="img/red-en.webp" alt="Water sender detail: chart of amounts and a notice that December went up compared with the average." width="600" height="1305" loading="lazy">
+        </figure>
+        <div class="txt">
+          <p class="num">04</p>
+          <h3><span lang="es">Tus papeles, <mark>conectados</mark></span><span lang="en">Your papers, <mark>connected</mark></span></h3>
+          <p lang="es">Se guardan y se agrupan por remitente. Paperduck te avisa si un monto cambió, si dos pagos caen en la misma semana o si una carta sigue a otra anterior.</p>
+          <p lang="en">Documents are saved and grouped by sender. Paperduck lets you know when an amount changed, when two payments fall in the same week, or when a letter follows an earlier one.</p>
+        </div>
+      </article>
+
+      <div class="duo">
+        <article class="tile" data-reveal>
+          <div class="share-art" aria-hidden="true">
+            <div class="sheet-ui">
+              <span class="app a1"></span><span class="app a2"></span>
+              <span class="app pd"><img src="favicon.svg" alt="" width="48" height="48"></span>
+              <span class="app a3"></span>
+            </div>
+          </div>
+          <h3><span lang="es">Compártelo desde otra app</span><span lang="en">Share it from another app</span></h3>
+          <p lang="es">¿El aviso llegó como PDF o como foto? Compártelo con Paperduck desde la app donde lo tengas y te lo explica.</p>
+          <p lang="en">Did the notice arrive as a PDF or a photo? Share it to Paperduck from the app where you have it, and it explains it.</p>
+        </article>
+        <article class="tile" data-reveal>
+          <div class="widget" aria-hidden="true">
+            <p class="w-h"><img src="img/patito_mini.svg" alt="" width="26" height="22"><span lang="es">Vence pronto</span><span lang="en">Due soon</span></p>
+            <div class="w-row"><span class="w-d"><b>1</b><small lang="es">ENE</small><small lang="en">JAN</small></span><span class="w-t">Lakeview Auto Insurance</span><span class="w-a">$412.00</span></div>
+            <div class="w-row"><span class="w-d"><b>15</b><small lang="es">ENE</small><small lang="en">JAN</small></span><span class="w-t">Riverside Water Service</span><span class="w-a">$84.50</span></div>
+          </div>
+          <h3><span lang="es">Widget "Vence pronto"</span><span lang="en">"Due soon" widget</span></h3>
+          <p lang="es">Mira lo que vence en la pantalla de inicio y en la pantalla bloqueada, sin abrir la app.</p>
+          <p lang="en">See what's due on the Home Screen and the Lock Screen, without opening the app.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacidad -->
+  <section class="priv" id="privacidad" aria-labelledby="p-t">
+    <div class="wrap priv-in">
+      <div data-reveal>
+        <p class="eyebrow light"><span lang="es">Privado</span><span lang="en">Private</span></p>
+        <h2 id="p-t"><span lang="es">Todo pasa <mark>en tu iPhone</mark>.</span><span lang="en">Everything stays <mark>on your iPhone</mark>.</span></h2>
+        <p class="sub" lang="es">Paperduck lee y explica dentro de tu iPhone. Tus documentos no se suben a internet y nadie de Moonemy Labs puede verlos.</p>
+        <p class="sub" lang="en">Paperduck reads and explains on your iPhone. Your documents are not uploaded and nobody at Moonemy Labs can see them.</p>
+        <img class="priv-duck" src="img/patito_sentado.svg" alt="" width="220" height="200" loading="lazy">
+      </div>
+      <ul class="checks" role="list">
+        <li data-reveal>
+          <h3><span lang="es">Sin cuenta</span><span lang="en">No account</span></h3>
+          <p lang="es">Sin inicio de sesión. Abres la app y empiezas.</p>
+          <p lang="en">No sign-in. Open the app and start.</p>
+        </li>
+        <li data-reveal>
+          <h3><span lang="es">Sin anuncios y sin rastreo</span><span lang="en">No ads and no tracking</span></h3>
+          <p lang="es">Sin analítica de terceros. No vendemos ni compartimos datos.</p>
+          <p lang="en">No third-party analytics. We don't sell or share data.</p>
+        </li>
+        <li data-reveal>
+          <h3><span lang="es">Con Apple Intelligence</span><span lang="en">With Apple Intelligence</span></h3>
+          <p lang="es">Las explicaciones y las respuestas se escriben en tu iPhone.</p>
+          <p lang="en">Explanations and answers are written on your iPhone.</p>
+        </li>
+        <li data-reveal>
+          <h3><span lang="es">Sin Apple Intelligence</span><span lang="en">Without Apple Intelligence</span></h3>
+          <p lang="es">Puedes descargar el patito con IA (opcional): un modelo que responde en tu iPhone. Pesa unos 350 MB, se descarga una sola vez y no envía ningún dato tuyo. Si no lo descargas, Paperduck explica con reglas fijas.</p>
+          <p lang="en">You can download the AI duck (optional): a model that answers on your iPhone. It is about 350 MB, downloads once and sends none of your data. If you don't download it, Paperduck explains with fixed rules.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Precio -->
+  <section class="price" id="precio" aria-labelledby="pr-t">
+    <div class="wrap">
+      <div class="sec-head center" data-reveal>
+        <p class="eyebrow"><span lang="es">Precio</span><span lang="en">Pricing</span></p>
+        <h2 id="pr-t"><span lang="es">Gratis para empezar. <mark>Un solo pago</mark> para todo.</span><span lang="en">Free to start. <mark>One payment</mark> for everything.</span></h2>
+      </div>
+      <div class="plans">
+        <article class="plan" data-reveal>
+          <h3><span lang="es">Gratis</span><span lang="en">Free</span></h3>
+          <ul role="list" lang="es">
+            <li>Explicaciones sin límite</li>
+            <li>Guarda hasta 5 documentos (los de ejemplo no cuentan)</li>
+            <li>Hasta 3 recordatorios activos</li>
+            <li>Preguntas sobre un documento</li>
+          </ul>
+          <ul role="list" lang="en">
+            <li>Unlimited explanations</li>
+            <li>Save up to 5 documents (samples don't count)</li>
+            <li>Up to 3 active reminders</li>
+            <li>Questions about one document</li>
+          </ul>
+        </article>
+        <article class="plan plus" data-reveal>
+          <p class="badge"><span lang="es">Un solo pago</span><span lang="en">One-time purchase</span></p>
+          <h3>Paperduck Plus</h3>
+          <ul role="list" lang="es">
+            <li>Documentos guardados sin límite</li>
+            <li>Recordatorios sin límite</li>
+            <li>Pregúntale al patito sobre todos tus papeles a la vez</li>
+            <li>Sin suscripción. Con En Familia, una compra sirve para tu grupo familiar</li>
+          </ul>
+          <ul role="list" lang="en">
+            <li>Unlimited saved documents</li>
+            <li>Unlimited reminders</li>
+            <li>Ask the duck about all your papers at once</li>
+            <li>No subscription. With Family Sharing, one purchase covers your family group</li>
+          </ul>
+        </article>
+      </div>
+      <aside class="parents" data-reveal>
+        <img src="img/patito_resuelto.svg" alt="" width="280" height="220" loading="lazy">
+        <div>
+          <h3><span lang="es">Para ayudar a tus papás</span><span lang="en">To help your parents</span></h3>
+          <p lang="es">Instálala en el iPhone de tu mamá o de tu papá. Pueden leer cada explicación en su idioma o escucharla.</p>
+          <p lang="en">Install it on your mom's or dad's iPhone. They can read each explanation in their language or listen to it.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="faq" id="preguntas" aria-labelledby="q-t">
+    <div class="wrap faq-in">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow"><span lang="es">Preguntas</span><span lang="en">FAQ</span></p>
+        <h2 id="q-t"><span lang="es">Lo que más nos preguntan</span><span lang="en">Common questions</span></h2>
+        <p class="sub" lang="es">¿Otra duda? Escríbenos a <a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a>.</p>
+        <p class="sub" lang="en">Another question? Write to <a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a>.</p>
+      </div>
+      <div class="qa">
+        <details>
+          <summary><span lang="es">¿Paperduck me dice qué hacer o si debo pagar?</span><span lang="en">Does Paperduck tell me what to do or whether to pay?</span></summary>
+          <p lang="es">No. Paperduck no da consejos financieros, legales ni fiscales. Explica lo que dice el documento. Revisa siempre el original y, si tienes dudas, llama al remitente.</p>
+          <p lang="en">No. Paperduck does not give financial, legal or tax advice. It explains what the document says. Always check the original and, if you have questions, call the sender.</p>
+        </details>
+        <details>
+          <summary><span lang="es">¿Sirve para resultados médicos?</span><span lang="en">Does it work for medical results?</span></summary>
+          <p lang="es">Paperduck está hecha para cartas, recibos y avisos. No interpreta resultados médicos ni da consejos médicos. Para eso, habla con tu médico.</p>
+          <p lang="en">Paperduck is made for letters, bills and notices. It does not interpret medical results or give medical advice. For that, talk to your doctor.</p>
+        </details>
+        <details>
+          <summary><span lang="es">¿Necesito Apple Intelligence?</span><span lang="en">Do I need Apple Intelligence?</span></summary>
+          <p lang="es">No. Con Apple Intelligence, las explicaciones y las respuestas se escriben en tu iPhone. Sin ella, puedes descargar el patito con IA (opcional, unos 350 MB, necesita un iPhone con 6 GB de memoria o más). Si no lo descargas, Paperduck explica con reglas fijas y busca en tus papeles por palabras.</p>
+          <p lang="en">No. With Apple Intelligence, explanations and answers are written on your iPhone. Without it, you can download the AI duck (optional, about 350 MB, needs an iPhone with 6 GB of memory or more). If you don't download it, Paperduck explains with fixed rules and searches your papers by keyword.</p>
+        </details>
+        <details>
+          <summary><span lang="es">¿Se suben mis documentos a internet?</span><span lang="en">Are my documents uploaded?</span></summary>
+          <p lang="es">No. Se leen, se explican y se guardan en tu iPhone. No hay cuenta ni servidores de Moonemy Labs que los reciban. El modelo opcional se descarga una vez y no envía ningún dato tuyo.</p>
+          <p lang="en">No. They are read, explained and saved on your iPhone. There is no account and no Moonemy Labs server that receives them. The optional model downloads once and sends none of your data.</p>
+        </details>
+        <details>
+          <summary><span lang="es">¿En qué idiomas explica?</span><span lang="en">Which languages does it explain in?</span></summary>
+          <p lang="es">En español y en inglés. Una carta en inglés se puede explicar en español, y al revés.</p>
+          <p lang="en">In English and Spanish. A letter in English can be explained in Spanish, and the other way around.</p>
+        </details>
+        <details>
+          <summary><span lang="es">¿Plus es una suscripción?</span><span lang="en">Is Plus a subscription?</span></summary>
+          <p lang="es">No. Paperduck Plus es una compra única. Con En Familia, una sola compra sirve para tu grupo familiar.</p>
+          <p lang="en">No. Paperduck Plus is a one-time purchase. With Family Sharing, one purchase covers your family group.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="img/logo-oscuro.svg" alt="Paperduck" width="1760" height="420" loading="lazy">
+      <p lang="es">Tus papeles, en orden. Una app de <a href="../">Moonemy Labs</a>.</p>
+      <p lang="en">Your paperwork, handled. An app by <a href="../">Moonemy Labs</a>.</p>
+    </div>
+    <nav class="foot-links" aria-label="Legal y ayuda / Legal and help">
+      <span lang="es"><a href="privacidad.html">Privacidad</a><a href="soporte.html">Soporte</a></span>
+      <span lang="en"><a href="privacy.html">Privacy</a><a href="support.html">Support</a></span>
+      <a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a>
+    </nav>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 Moonemy Labs</span>
+    <span lang="es">Paperduck no da consejos financieros, legales, fiscales ni médicos.</span>
+    <span lang="en">Paperduck does not give financial, legal, tax or medical advice.</span>
+  </div>
+</footer>
 </body>
 </html>

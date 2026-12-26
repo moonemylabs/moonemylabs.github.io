@@ -1,66 +1,273 @@
 <!doctype html>
-<html lang="es" data-lang="es">
+<html lang="es" data-lang="es"
+  data-title-es="Moonemy Labs · Apps útiles para el día a día"
+  data-title-en="Moonemy Labs · Useful apps for everyday life">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moonemy Labs</title>
-<meta name="description" content="Moonemy Labs: apps tranquilas para el día a día.">
-<link rel="icon" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="lang.js"></script>
+<title>Moonemy Labs · Apps útiles para el día a día</title>
+<meta name="description" content="Moonemy Labs es un estudio independiente. Hacemos apps para iPhone y iPad sin cuentas, sin anuncios y sin rastreo. Useful apps for iPhone and iPad, with no accounts, no ads and no tracking.">
+<meta name="theme-color" content="#151833">
+<link rel="canonical" href="https://moonemylabs.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonemy Labs">
+<meta property="og:title" content="Moonemy Labs · Apps útiles para el día a día">
+<meta property="og:description" content="Estudio independiente. Apps para iPhone y iPad sin cuentas, sin anuncios y sin rastreo.">
+<meta property="og:url" content="https://moonemylabs.github.io/">
+<meta property="og:image" content="https://moonemylabs.github.io/assets/img/og-moonemy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Moonemy Labs: los iconos de Plumo, CoveWithin, Focus Universe, Brain Village y Paperduck.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moonemy Labs · Apps útiles para el día a día">
+<meta name="twitter:description" content="Estudio independiente. Apps para iPhone y iPad sin cuentas, sin anuncios y sin rastreo.">
+<meta name="twitter:image" content="https://moonemylabs.github.io/assets/img/og-moonemy.png">
+
+<link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/home.css">
+<script src="assets/idioma.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <nav class="nav">
-    <a class="brand" href="./"><span class="dot"></span>Moonemy Labs</a>
-    <span class="spacer"></span>
-    <div class="langs" role="group" aria-label="Idioma / Language"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button></div>
-  </nav>
-  <section class="hero" style="grid-template-columns:1fr;padding-bottom:24px">
-    <div>
-      <h1 lang="es">Apps tranquilas para <span>el día a día</span>.</h1>
-      <h1 lang="en">Calm apps for <span>everyday life</span>.</h1>
-      <p class="lead" lang="es" style="max-width:44ch">Hacemos apps sencillas y amables, pensadas para mentes que necesitan menos ruido y más calma.</p>
-      <p class="lead" lang="en" style="max-width:44ch">We make simple, kind apps for minds that need less noise and more calm.</p>
+<a class="skip" href="#apps"><span lang="es">Ir a las apps</span><span lang="en">Skip to the apps</span></a>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="./">
+      <img src="assets/img/moonemy-mark.svg" alt="" width="34" height="34">
+      <span>Moonemy Labs</span>
+    </a>
+    <nav class="links" aria-label="Secciones / Sections">
+      <a href="#apps">Apps</a>
+      <a href="#como"><span lang="es">Cómo trabajamos</span><span lang="en">How we work</span></a>
+      <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Portada -->
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="kicker"><span lang="es">Estudio independiente · iPhone y iPad</span><span lang="en">Independent studio · iPhone and iPad</span></p>
+        <h1 id="hero-t">
+          <span lang="es">Apps útiles para el día a día, <em>hechas con cuidado</em>.</span>
+          <span lang="en">Useful apps for everyday life, <em>made with care</em>.</span>
+        </h1>
+        <p class="lead" lang="es">Hacemos apps pequeñas que resuelven bien una cosa. Sin cuentas, sin anuncios y sin rastreo. Tus datos se quedan en tu dispositivo.</p>
+        <p class="lead" lang="en">We make small apps that do one thing well. No accounts, no ads and no tracking. Your data stays on your device.</p>
+        <div class="cta">
+          <a class="btn moon" href="#apps"><span lang="es">Ver las apps</span><span lang="en">See the apps</span></a>
+          <a class="btn ghost" href="paperduck/"><span lang="es">Conoce Paperduck</span><span lang="en">Meet Paperduck</span></a>
+        </div>
+      </div>
+      <div class="orbit" aria-hidden="true">
+        <span class="ring"></span>
+        <img class="o o1" src="assets/img/icon-plumo-384.webp" alt="" width="384" height="384">
+        <img class="o o2" src="assets/img/icon-paperduck-384.webp" alt="" width="384" height="384">
+        <img class="o o3" src="assets/img/icon-covewithin-384.webp" alt="" width="384" height="384">
+        <img class="o o4" src="assets/img/icon-focusuniverse-384.webp" alt="" width="384" height="384">
+        <img class="o o5" src="assets/img/icon-brainvillage-384.webp" alt="" width="384" height="384">
+      </div>
     </div>
   </section>
-  <a class="app-card" href="covewithin/">
-    <img src="covewithin/logo.png" alt="">
-    <div>
-      <h3>CoveWithin</h3>
-      <p lang="es">Un pequeño espacio para volver a ti. Rutinas sencillas para mentes con TDAH.</p>
-      <p lang="en">A little space to come back to yourself. Simple routines for ADHD minds.</p>
-      <div class="links"><span lang="es">Conocer la app →</span><span lang="en">Meet the app →</span></div>
+
+  <!-- App destacada -->
+  <section class="featured" aria-labelledby="feat-t">
+    <div class="wrap">
+      <div class="pd" data-reveal>
+        <div class="pd-copy">
+          <p class="tag"><span lang="es">Nueva · Próximamente</span><span lang="en">New · Coming soon</span></p>
+          <img class="pd-logo" src="paperduck/img/logo.svg" alt="Paperduck" width="1760" height="420">
+          <h2 id="feat-t">
+            <span lang="es">Tus papeles, <mark>en orden</mark>.</span>
+            <span lang="en">Your paperwork, <mark>handled</mark>.</span>
+          </h2>
+          <p lang="es">Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. ¿Te llegó una carta en inglés? Te la explica en español, con la línea original de cada dato.</p>
+          <p lang="en">Paperduck reads, explains and organizes your letters, bills and notices on your iPhone. Each detail shows the line of the document it came from, so you can check it.</p>
+          <ul class="chips" role="list">
+            <li lang="es">Sin cuenta</li><li lang="es">Todo en tu iPhone</li><li lang="es">Un solo pago</li>
+            <li lang="en">No account</li><li lang="en">All on your iPhone</li><li lang="en">One payment</li>
+          </ul>
+          <a class="btn ink" href="paperduck/"><span lang="es">Conocer Paperduck</span><span lang="en">Meet Paperduck</span></a>
+        </div>
+        <div class="pd-art">
+          <div class="phone">
+            <img lang="es" src="paperduck/img/resultado-es.webp" alt="Paperduck explica una factura de agua: fecha límite 15 de enero, 84.50 dólares." width="600" height="1305" loading="lazy">
+            <img lang="en" src="paperduck/img/resultado-en.webp" alt="Paperduck explains a water bill: deadline January 15, $84.50." width="600" height="1305" loading="lazy">
+          </div>
+          <img class="duck" src="paperduck/img/patito_asomado.svg" alt="" width="220" height="200">
+        </div>
+      </div>
     </div>
-  </a>
-  <a class="app-card" href="focusuniverse/" style="margin-top:16px">
-    <img src="focusuniverse/logo.png" alt="">
-    <div>
-      <h3>Focus Universe</h3>
-      <p lang="es">Un temporizador de enfoque que construye tu propia galaxia de estrellas, sesión a sesión.</p>
-      <p lang="en">A focus timer that builds your own galaxy of stars, one session at a time.</p>
-      <div class="links"><span lang="es">Conocer la app →</span><span lang="en">Meet the app →</span></div>
+  </section>
+
+  <!-- Todas las apps -->
+  <section class="apps" id="apps" aria-labelledby="apps-t">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <p class="kicker dark"><span lang="es">Nuestras apps</span><span lang="en">Our apps</span></p>
+        <h2 id="apps-t"><span lang="es">Cinco apps, una misma forma de hacerlas.</span><span lang="en">Five apps, one way of making them.</span></h2>
+      </div>
+
+      <ul class="grid" role="list">
+        <li class="card" style="--c:#5B5BB5" data-reveal>
+          <img src="assets/img/icon-plumo-192.webp" alt="" width="192" height="192" loading="lazy">
+          <div class="body">
+            <p class="plat">iPhone · iPad</p>
+            <h3>Plumo</h3>
+            <p lang="es">Escribe tu día a mano en tu plantilla. Plumo te recuerda lo que sigue y pasa lo pendiente a mañana.</p>
+            <p lang="en">Write your day by hand on your template. Plumo reminds you what's next and moves what's left to tomorrow.</p>
+          </div>
+          <div class="actions">
+            <a href="plumo/"><span lang="es">Ver la app</span><span lang="en">See the app</span><span class="vh"> Plumo</span> <span aria-hidden="true">→</span></a>
+            <a class="store" href="https://apps.apple.com/app/id6838525991" rel="noopener">App Store<span class="vh"> · Plumo</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+
+        <li class="card" style="--c:#3F6B4E" data-reveal>
+          <img src="assets/img/icon-covewithin-192.webp" alt="" width="192" height="192" loading="lazy">
+          <div class="body">
+            <p class="plat">iPhone</p>
+            <h3>CoveWithin</h3>
+            <p lang="es">Rutinas sencillas, una cosa a la vez y sin culpa. Pensada con las mentes con TDAH en cuenta.</p>
+            <p lang="en">Simple routines, one thing at a time, no guilt. Designed with ADHD minds in mind.</p>
+          </div>
+          <div class="actions">
+            <a href="covewithin/"><span lang="es">Ver la app</span><span lang="en">See the app</span><span class="vh"> CoveWithin</span> <span aria-hidden="true">→</span></a>
+            <a class="store" href="https://apps.apple.com/app/id6836586281" rel="noopener">App Store<span class="vh"> · CoveWithin</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+
+        <li class="card" style="--c:#D89412" data-reveal>
+          <img src="assets/img/icon-focusuniverse-192.webp" alt="" width="192" height="192" loading="lazy">
+          <div class="body">
+            <p class="plat">iPhone</p>
+            <h3>Focus Universe</h3>
+            <p lang="es">Un temporizador de enfoque en pixel art. Cada sesión agrega una estrella a tu galaxia.</p>
+            <p lang="en">A pixel-art focus timer. Every session adds a star to your galaxy.</p>
+          </div>
+          <div class="actions">
+            <a href="focusuniverse/"><span lang="es">Ver la app</span><span lang="en">See the app</span><span class="vh"> Focus Universe</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="card" style="--c:#C8553D" data-reveal>
+          <img src="assets/img/icon-brainvillage-192.webp" alt="" width="192" height="192" loading="lazy">
+          <div class="body">
+            <p class="plat">iPad</p>
+            <h3>Brain Village</h3>
+            <p lang="es">Cuatro juegos tranquilos en una casita de campo: rompecabezas, parejas, sopa de letras y preguntas. Letra grande y sin apuro.</p>
+            <p lang="en">Four calm games in a little country house: jigsaw, pairs, word search and questions. Big letters and no rush.</p>
+          </div>
+          <div class="actions">
+            <a href="brainvillage/"><span lang="es">Ayuda y privacidad</span><span lang="en">Help and privacy</span><span class="vh"> · Brain Village</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="card new" style="--c:#1E3FD8" data-reveal>
+          <img src="assets/img/icon-paperduck-192.webp" alt="" width="192" height="192" loading="lazy">
+          <div class="body">
+            <p class="plat">iPhone <span class="soon" lang="es">Próximamente</span><span class="soon" lang="en">Coming soon</span></p>
+            <h3>Paperduck</h3>
+            <p lang="es">Tus papeles, en orden. Lee, explica y ordena tus cartas, recibos y avisos en tu iPhone.</p>
+            <p lang="en">Your paperwork, handled. Reads, explains and organizes your letters, bills and notices on your iPhone.</p>
+          </div>
+          <div class="actions">
+            <a href="paperduck/"><span lang="es">Ver la app</span><span lang="en">See the app</span><span class="vh"> Paperduck</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="card note" data-reveal>
+          <p class="kicker dark"><span lang="es">Un estudio pequeño</span><span lang="en">A small studio</span></p>
+          <p lang="es">Diseñamos cada app, la probamos en dispositivos reales y la seguimos cuidando después de publicarla. Si algo falla o tienes una idea, escríbenos.</p>
+          <p lang="en">We design each app, test it on real devices and keep caring for it after launch. If something breaks or you have an idea, write to us.</p>
+          <a class="mail" href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a>
+        </li>
+      </ul>
     </div>
-  </a>
-<a class="app-card">.
-     Usa las clases que ya existen en style.css del sitio (app-card, links). -->
-  <a class="app-card" href="paperduck/" style="margin-top:16px">
-    <img src="paperduck/icon.png" alt="">
-    <div>
-      <h3>Paperduck</h3>
-      <p lang="es">Tus papeles, en orden. Lee, explica y ordena tus cartas y recibos en tu iPhone.</p>
-      <p lang="en">Your paperwork, handled. Reads, explains and organizes your letters and bills on your iPhone.</p>
-      <div class="links"><span lang="es">Conocer la app →</span><span lang="en">Meet the app →</span></div>
+  </section>
+
+  <!-- Cómo hacemos apps -->
+  <section class="how" id="como" aria-labelledby="how-t">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <p class="kicker"><span lang="es">Cómo hacemos apps</span><span lang="en">How we make apps</span></p>
+        <h2 id="how-t"><span lang="es">Cuatro reglas que seguimos en todas.</span><span lang="en">Four rules we follow in every app.</span></h2>
+      </div>
+      <ol class="rules" role="list">
+        <li data-reveal>
+          <span class="n" aria-hidden="true">01</span>
+          <h3><span lang="es">Privadas desde el diseño</span><span lang="en">Private by design</span></h3>
+          <p lang="es">Sin cuenta ni inicio de sesión. Lo que guardas se queda en tu dispositivo y no tenemos servidores que lo reciban.</p>
+          <p lang="en">No account and no sign-in. What you save stays on your device, and we have no servers that receive it.</p>
+        </li>
+        <li data-reveal>
+          <span class="n" aria-hidden="true">02</span>
+          <h3><span lang="es">IA en tu dispositivo</span><span lang="en">On-device AI</span></h3>
+          <p lang="es">Cuando una app usa IA, corre en tu iPhone o iPad. Si tu equipo no la tiene, la app sigue funcionando con reglas fijas.</p>
+          <p lang="en">When an app uses AI, it runs on your iPhone or iPad. If your device doesn't support it, the app keeps working with fixed rules.</p>
+        </li>
+        <li data-reveal>
+          <span class="n" aria-hidden="true">03</span>
+          <h3><span lang="es">Sin anuncios ni rastreo</span><span lang="en">No ads, no tracking</span></h3>
+          <p lang="es">No mostramos anuncios, no usamos analítica de terceros y no vendemos datos.</p>
+          <p lang="en">We don't show ads, we don't use third-party analytics and we don't sell data.</p>
+        </li>
+        <li data-reveal>
+          <span class="n" aria-hidden="true">04</span>
+          <h3><span lang="es">Pagas una vez</span><span lang="en">Pay once</span></h3>
+          <p lang="es">Cada app tiene una parte gratis que sirve de verdad. Lo demás se desbloquea con una sola compra, sin suscripción.</p>
+          <p lang="en">Every app has a free part that is truly useful. The rest unlocks with a single purchase, no subscription.</p>
+        </li>
+      </ol>
     </div>
-  </a>
-  <div style="height:64px"></div>
-</div>
-<footer class="foot"><div class="wrap">
-  <span>© 2026 Moonemy Labs</span>
-  <a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a>
-</div></footer>
+  </section>
+</main>
+
+<footer class="foot" id="contacto">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="assets/img/moonemy-mark.svg" alt="" width="44" height="44">
+      <div>
+        <p class="name">Moonemy Labs</p>
+        <p lang="es">Apps para iPhone y iPad.</p>
+        <p lang="en">Apps for iPhone and iPad.</p>
+      </div>
+    </div>
+    <nav aria-label="Apps">
+      <p class="fh">Apps</p>
+      <ul role="list">
+        <li><a href="plumo/">Plumo</a></li>
+        <li><a href="covewithin/">CoveWithin</a></li>
+        <li><a href="focusuniverse/">Focus Universe</a></li>
+        <li><a href="brainvillage/">Brain Village</a></li>
+        <li><a href="paperduck/">Paperduck</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="fh"><span lang="es">Contacto</span><span lang="en">Contact</span></p>
+      <p><a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a></p>
+      <p class="small" lang="es">Respondemos en español o en inglés.</p>
+      <p class="small" lang="en">We reply in English or Spanish.</p>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 Moonemy Labs</span>
+    <span lang="es">Esta página no usa cookies ni analítica.</span>
+    <span lang="en">This page uses no cookies or analytics.</span>
+  </div>
+</footer>
 </body>
 </html>

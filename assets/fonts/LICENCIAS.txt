@@ -1,0 +1,7 @@
+Fuentes incluidas / Bundled fonts (SIL Open Font License 1.1, https://openfontlicense.org)
+
+- Fraunces (600, 600 italic): Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+- IBM Plex Sans (400, 600): Copyright 2019 IBM Corp. Reserved Font Name "Plex".
+- IBM Plex Mono (500): Copyright 2017 IBM Corp. Reserved Font Name "Plex".
+
+Archivos convertidos a WOFF2 sin cambios en los glifos. / Converted to WOFF2 with no glyph changes.
