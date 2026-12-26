@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es" data-l="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paperduck · Tus papeles, en orden</title>
+<meta name="description" content="Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. Sin cuenta. Un solo pago.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="paperduck.css">
+<script>
+(function(){var l=(navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en';
+function set(x){document.documentElement.setAttribute('data-l',x);document.documentElement.lang=x;
+document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===x?'true':'false')});}
+set(l);document.addEventListener('DOMContentLoaded',function(){set(l);document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){l=b.dataset.v;set(l)})})});})();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="./"><img src="logo.svg" alt="Paperduck"></a><span class="spacer"></span>
+    <div class="langs" role="group" aria-label="Idioma / Language"><button data-v="es" aria-pressed="true">ES</button> <button data-v="en" aria-pressed="false">EN</button></div></nav>
+  <section class="hero">
+    <div>
+      <h1 lang="es">Tus papeles, <span class="marca">en orden</span>.</h1>
+      <h1 lang="en">Your paperwork, <span class="marca">handled</span>.</h1>
+      <p class="lead" lang="es">Paperduck lee, explica y ordena tus cartas, recibos y avisos en tu iPhone. No hace los trámites por ti: tú decides qué hacer.</p>
+      <p class="lead" lang="en">Paperduck reads, explains and organizes your letters, bills and notices on your iPhone. It does not do the paperwork for you: you decide what to do.</p>
+    </div>
+    <img src="icon.png" alt="">
+  </section>
+  <main class="hoja">
+    <ul class="puntos">
+      <li lang="es"><b>¿Una carta en inglés?</b> Te la explica en español, con la línea original de cada dato.</li>
+      <li lang="en"><b>A letter in English?</b> It explains it in Spanish or English, with the original line for each detail.</li>
+      <li lang="es"><b>Tus papeles, conectados.</b> Se agrupan por remitente y te avisa si un monto cambió o si dos pagos caen en la misma semana.</li>
+      <li lang="en"><b>Your papers, connected.</b> Grouped by sender, with a notice when an amount changed or two payments fall in the same week.</li>
+      <li lang="es"><b>¿Qué hago primero?</b> Tus pendientes por fecha y monto, con recordatorios cuando tú confirmas la fecha.</li>
+      <li lang="en"><b>What do I do first?</b> What is pending by date and amount, with reminders once you confirm the date.</li>
+      <li lang="es"><b>Todo en tu iPhone.</b> Sin cuenta, sin anuncios, sin rastreo. Tus documentos no se suben a internet.</li>
+      <li lang="en"><b>All on your iPhone.</b> No account, no ads, no tracking. Your documents are not uploaded.</li>
+      <li lang="es"><b>Un solo pago.</b> Gratis para empezar. Paperduck Plus es una compra única que se comparte con tu familia.</li>
+      <li lang="en"><b>One payment.</b> Free to start. Paperduck Plus is a one-time purchase shared with your family.</li>
+    </ul>
+    <p class="nota" lang="es">Paperduck no da consejos financieros, legales ni fiscales. Explica lo que dice el documento.</p>
+    <p class="nota" lang="en">Paperduck does not give financial, legal or tax advice. It explains what the document says.</p>
+    <p lang="es"><span class="boton" aria-disabled="true">Pronto en la App Store</span></p>
+    <p lang="en"><span class="boton" aria-disabled="true">Coming soon to the App Store</span></p>
+  </main>
+  <footer class="pie">
+    <span lang="es"><a href="privacidad.html">Privacidad</a><a href="soporte.html">Soporte</a><a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a> © 2026 Moonemy Labs</span>
+    <span lang="en"><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="mailto:moonemylabs@icloud.com">moonemylabs@icloud.com</a> © 2026 Moonemy Labs</span>
+  </footer>
+</div>
+</body>
+</html>
